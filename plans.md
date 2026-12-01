@@ -45,7 +45,7 @@ The texting assistant, where you reply in your own words and get instant answers
 
 Your own post-match report and the scrimmage reports stay free. Your team's post-match report comes with the Agent plan. 
 
-Captains can take the **Captain** plan for the team: the Lineup report before each match, the Weekly report, every post-match report, the lineup tool and unlimited schedule imports — $24.99/month per team, $12.49 for the first 3 months in 2026, paid by the captain. It includes the Agent plan for the team's captains and co-captains, and no coordination fees on the team's own events. The captain can share the reports with anyone. Captains of more than one team can take **Captain for all your teams** instead.
+Captains can take the **Captain** plan for the team: the Lineup report before each match, the Weekly report, every post-match report, the lineup tool and unlimited schedule imports — $24.99/month per team, $12.49 for the first 3 months in 2026, paid by the captain. It includes the Agent plan for the team's captains and co-captains, and no coordination fees on the team's own events. The captain can share the reports with anyone. Captains of more than one team can take **Captain for unlimited teams** instead: every team they captain or co-captain, new ones included.
 
 ## Plans
 
@@ -57,7 +57,7 @@ Captains can take the **Captain** plan for the team: the Lineup report before ea
 | **Agent:** reply by text in your own words, ask questions, your team's post-match report | $2.99/month | $1.49/month |
 | **Agent + Event Unlimited** | $5.48/month | $2.74/month |
 | **Captain:** team reports, the lineup tool and unlimited schedule imports for the team, Agent for the captains, no coordination fees for the team's members | $24.99/month | $12.49/month |
-| **Captain, all your teams:** the Captain plan for every team you captain or co-captain, including teams you start later | $49.98/month | $24.98/month |
+| **Captain, unlimited teams:** the Captain plan for every team you captain or co-captain, new ones included | $49.98/month | $24.98/month |
 | **Finding a sub:** organizers or captains needing subs to fill a court | $3 per sub found, paid by whoever asked | $3 |
 
 All prices are before Washington State sales tax. Headcount Buddy currently serves the Seattle & Eastside area in Washington, USA.
