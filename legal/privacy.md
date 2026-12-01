@@ -4,7 +4,9 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-12-01 · **Version:** 0.7 (this policy and the [terms of service](terms) are versioned together)
+**Last updated:** 2026-12-01 · **Version:** 0.8 (this policy and the [terms of service](terms) are versioned together)
+
+**What changed in 0.8:** we now offer Player Recruiting: anyone can search the public league records we hold to find players for a team. This policy says so, says that the town a public roster lists beside a player is part of the public playing history we use, says that the cookie and the coded value we already used to limit the What-if also limit how many free searches a device can run, and describes the cookie that keeps which player you are when you sign in to use it. As with the rest of our public pages, we do not leave a player out of these searches on request. It also describes claiming your player profile, which links your account to the public records under your name, and saying you are looking for a team, which Player Recruiting then shows. Nothing else changes.
 
 **What changed in 0.7:** the PixieNet partnership ended on November 30, 2026; we delete what PixieNet sent us on December 1, 2026. This policy no longer describes the partnership: its section is replaced by "Data from our former partner, PixieNet", which records what we delete and what we keep. It also says that we hold your email address only if you give it to us, for calendar invites. Nothing else changes.
 
@@ -33,15 +35,17 @@ When you (as a player or organizer) interact with Headcount Buddy, we collect:
 - **Email address** — only if you give it to us, so we can send you calendar invites for your events.
 - **Gender** — for Mixed teams, so we can balance Mixed courts. Your organizer gives it to us. For teams that were linked to PixieNet, we kept the gender PixieNet had sent us, and your organizer can change it.
 - **Availability and match details** — when you have said you are free to play, and the lineups and scores you or your teammates report to us.
-- **Playing history from public sources** — for tennis, we may use league records from public sources: match results, lineups, team rosters and schedules, the rating levels published with them, and ratings computed from them. There is no shared ID between our records and those public records, so we match you to yours by name and team; if we have matched you to the wrong person, tell us and we will fix it. This covers players who do not use Headcount Buddy too — for example, opponents named in a match report — and they can use the rights below by emailing us. Headcount Buddy is not affiliated with the USTA.
+- **Playing history from public sources** — for tennis, we may use league records from public sources: match results, lineups, team rosters and schedules, the rating levels published with them, ratings computed from them, and the town a roster lists beside a player. There is no shared ID between our records and those public records, so we match you to yours by name and team; if we have matched you to the wrong person, tell us and we will fix it. This covers players who do not use Headcount Buddy too — for example, opponents named in a match report — and they can use the rights below by emailing us. Headcount Buddy is not affiliated with the USTA.
 
-- **Visits to our pages and reports** — which of our pages and reports are opened and which controls are used, without your name. We set a cookie that recognizes your browser, not you, when it comes back. To limit how often the interactive odds tool ("What-if") can be used, we set a second cookie for that, and we may keep a coded value made from your network address and browser type. The coded value is different every day and is not the address itself; the daily counts are deleted within days.
+- **Your player profile, if you claim it** — when you sign in and claim your player profile, we link your account to the public league records under that name, and keep when you claimed it and that you confirmed it is yours.
+- **That you are looking for a team, if you say so** — the leagues, years and levels you name, until you take them down or the season they are for has passed.
+- **Visits to our pages and reports** — which of our pages and reports are opened and which controls are used, without your name. We set a cookie that recognizes your browser, not you, when it comes back. To limit how often the interactive odds tool ("What-if") and Player Recruiting's searches can be used, we set a second cookie for that, and we may keep a coded value made from your network address and browser type. The coded value is different every day and is not the address itself; the daily counts are deleted within eight days. If you sign in on Headcount Buddy to use Player Recruiting, the recruiting page keeps which player you are in a cookie of its own for 30 days, so it can show how you are connected to the players you find. Only the player is passed to it, never your phone number, account details or messages.
 
 As the service evolves, we may collect additional data necessary to operate new coordination features. Any new data type will be documented in this policy before we begin collecting it, and material changes will be announced as described under "Changes to this policy" below.
 
 - **Billing records** — the coordination fees and plan charges you incur (which event, which month, the amount), the monthly statements we issue you, the reference on each statement and the date it was paid. Payments are made through Venmo under Venmo's own terms and privacy policy; we see only what Venmo shows a recipient (your Venmo name, the amount and the note). We hold no card or bank details.
 
-We do not collect location data, card or bank details, or any data beyond what is necessary to operate the service.
+We do not collect your device's location, card or bank details, or any data beyond what is necessary to operate the service. The town a public roster lists beside a player is part of the public playing history above.
 
 ## How we use it
 
@@ -52,6 +56,7 @@ We use this data to:
 - Improve the quality of our automated responses through aggregated, de-identified analysis.
 - Balance scrimmages, suggest lineups and court order, and write match and scrimmage reports, using your RSVPs and the public playing history above. Where a player has no rating on record, we estimate one and label it as an estimate.
 - Publish tennis pages that anyone can open and search by team or player name. They show the public playing history above — teams, rosters, schedules, standings, results, scores and who played on each court — and what we compute from it: odds, likely lineups and how strong a team is. They do not use your phone number, messages, RSVPs or availability.
+- Help people find players to recruit for a team ("Player Recruiting"). Anyone can search the public playing history above — names, teams, results, published and estimated ratings, and the town a roster lists — by league, level, rating and activity. If you have said you are looking for a team, it shows that you are, and for which league and level. It shows no contact details, and it does not use your phone number, messages, RSVPs, availability or anything else about your Headcount Buddy account, apart from which player you are when you are signed in.
 
 We do not use your data for advertising or sell it to third parties. **We do not share or sell your phone number, your SMS opt-in/opt-out status, or any related consent data with third parties for marketing purposes.** The only data sharing we do is operational, described in the next section.
 
@@ -63,7 +68,7 @@ To operate the service, we share data with:
 - **Anthropic, PBC** — provides AI that generates message responses. Message content (yours and ours) is sent to Anthropic for processing. Anthropic does not train its models on this data per their commercial terms. See Anthropic's privacy policy at anthropic.com/legal/privacy.
 - **DeepSeek** — also provides AI that writes message responses and reports. Message content and the information needed for a reply are sent to it for processing. See DeepSeek's privacy policy at deepseek.com/privacy.
 - **Players and captains on a team** — match and scrimmage reports name the players on each court, including opponents. Each report goes to the people on that team it is meant for.
-- **Anyone, on our public tennis pages** — the public league records and the estimates computed from them, described under "How we use it". Nothing you or your team tell us in messages, RSVPs or availability is on those pages.
+- **Anyone, on our public tennis pages and in Player Recruiting** — the public league records and the estimates computed from them, described under "How we use it", and, if you have said you are looking for a team, that you are and for which league and level. Nothing you or your team tell us in messages, RSVPs or availability is on those pages.
 - **Your team's organizer(s)** — organizers see their team's roster, message history with their team, and RSVP state.
 
 We do not share your data with anyone else. We do not share it for marketing purposes.
@@ -88,7 +93,7 @@ You can:
 - **Request a copy of your data** by emailing help@headcountbuddy.com.
 - **Request deletion of your data** by emailing help@headcountbuddy.com. Deletion may not extend to facts from public sources, such as results and playing history, and it cannot reach copies of reports that other people have kept.
 - **Ask us to correct your data**, including a wrong match to a public league record, by emailing help@headcountbuddy.com.
-- **Raise a concern about information we present**, in a report or on our public pages, by emailing help@headcountbuddy.com. Team rosters, published ratings, match results, scores and playing history are facts drawn from multiple public sources, and the odds we show are computed from those facts the same way for everyone; we do not remove them for one player or team. If a fact is wrong, tell us and we will check it. Interpretation and analysis, some of it written by AI, can miss nuance; if something concerns you, tell us and we will review it, and we may correct or remove it from the reports and pages we host. We cannot recall copies other people have kept. This does not limit any rights you have under applicable law.
+- **Raise a concern about information we present**, in a report or on our public pages, by emailing help@headcountbuddy.com. Team rosters, published ratings, match results, scores and playing history are facts drawn from multiple public sources, and the odds we show are computed from those facts the same way for everyone; we do not remove them for one player or team, and we do not leave a player out of Player Recruiting's searches. If a fact is wrong, tell us and we will check it. Interpretation and analysis, some of it written by AI, can miss nuance; if something concerns you, tell us and we will review it, and we may correct or remove it from the reports and pages we host. We cannot recall copies other people have kept. This does not limit any rights you have under applicable law.
 - **Get help** by replying `HELP` or `INFO` to any message from us.
 
 ## Security

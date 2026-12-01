@@ -4,7 +4,9 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-01 · **Version:** 0.7 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-01 · **Version:** 0.8 (these terms and the [privacy policy](privacy) are versioned together)
+
+**What changed in 0.8:** these terms now cover Player Recruiting, a search of the public league records we hold to find players for a team: what it shows, that it is free up to a number of searches a day and a week on each device, and what it may not be used for. They also cover claiming your player profile and saying you are looking for a team. Nothing else changes.
 
 **What changed in 0.7:** the PixieNet partnership ended on November 30, 2026, and its section and every other mention of it are gone from these terms. A team that was linked uses Headcount Buddy directly, under these terms like everyone else; subscriptions, charges and refunds for the time a team was on PixieNet remain between its members and PixieNet, under PixieNet's own terms. What happened to the data is in the [privacy policy](privacy). Nothing else changes.
 
@@ -32,6 +34,10 @@ We use AI (large language models) to generate responses and to act on the organi
 
 For tennis, we may use league records from public sources — match results, lineups, rosters, and the ratings published with them or computed from them — to balance scrimmages, suggest lineups, and write match and scrimmage reports. Apart from published rating levels, the ratings, odds and pairings we show are our own estimates. They are not official standings, and they do not guarantee how any match will go. Report commentary is partly written by AI; it is opinion, not a statement of fact, and may miss context. **Headcount Buddy is not affiliated with or endorsed by the USTA**, and nothing we show is an official USTA rating, ranking or record. The same is true of the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only and not for betting, and you may tell us about anything on them that concerns you at help@headcountbuddy.com.
 
+**Player Recruiting** lets anyone search the public league records we hold to find players for a team, by league, level, rating and activity. It shows what those records show and our own estimates, on the same terms as our public tennis pages, and it shows no contact details. It is free up to a number of searches a day and a week on each device, shown on the page. Signing in does not lift that limit; a subscription will, where we offer one.
+
+**Your player profile.** When we know which player you are — you are signed in, and your account is linked to your player — Player Recruiting shows how you are connected to the players you find, through the teams you have shared on public rosters. If your account is not linked yet, you may claim your player profile: the public league records under your name. You may claim only your own profile, and you confirm it is yours when you claim it. We may undo a claim, and close the account that made it, if the profile is someone else's. Once you have claimed your profile you may say you are looking for a team, naming the league and level; anyone using Player Recruiting can see that until you take it down or the season passes.
+
 ## What you agree not to do
 
 You agree not to:
@@ -40,7 +46,8 @@ You agree not to:
 - Try to bypass other users' opt-out preferences.
 - Reverse-engineer or attempt to disrupt the service.
 - Enroll players who have not given the organizer permission to share their phone number.
-- Misrepresent your identity or affiliation with a team.
+- Misrepresent your identity or affiliation with a team, or claim a player profile that is not yours.
+- Use Player Recruiting for anything but finding players for a team — for example, to harass anyone, to copy or republish its records in bulk, or to run automated searches or get around its limits.
 
 ## Organizers' responsibility for player consent
 
