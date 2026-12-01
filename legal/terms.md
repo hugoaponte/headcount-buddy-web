@@ -4,7 +4,7 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-11-30 · **Version:** 0.7 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-01 · **Version:** 0.7 (these terms and the [privacy policy](privacy) are versioned together)
 
 **What changed in 0.7:** the PixieNet partnership ended on November 30, 2026, and its section and every other mention of it are gone from these terms. A team that was linked uses Headcount Buddy directly, under these terms like everyone else; subscriptions, charges and refunds for the time a team was on PixieNet remain between its members and PixieNet, under PixieNet's own terms. What happened to the data is in the [privacy policy](privacy). Nothing else changes.
 

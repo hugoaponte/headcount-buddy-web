@@ -4,9 +4,9 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-11-30 · **Version:** 0.7 (this policy and the [terms of service](terms) are versioned together)
+**Last updated:** 2026-12-01 · **Version:** 0.7 (this policy and the [terms of service](terms) are versioned together)
 
-**What changed in 0.7:** the PixieNet partnership ended on November 30, 2026; on that date we deleted the member details PixieNet sent us, and we will finish deleting the league records it supplied by December 31, 2026. This policy no longer describes the partnership: its section is replaced by "Data from our former partner, PixieNet", which records what we deleted and what we kept. Nothing else changes.
+**What changed in 0.7:** the PixieNet partnership ended on November 30, 2026; we are deleting what PixieNet sent us and will finish by December 31, 2026. This policy no longer describes the partnership: its section is replaced by "Data from our former partner, PixieNet", which records what we are deleting and what we keep. It also says that we hold your email address only if you give it to us, for calendar invites. Nothing else changes.
 
 **What changed in 0.6:** this policy now describes our public tennis pages: what they show and where it comes from. It also describes what we record about visits to our pages and reports, including the cookies we set. It changes how we handle requests about playing history: match results and playing history are facts we cannot promise to remove, and you can ask us to review our interpretation and analysis of them. This replaces the earlier option to ask us to stop using your playing history. It also describes where league records come from more simply: public sources. Nothing else changes.
 
@@ -30,6 +30,7 @@ When you (as a player or organizer) interact with Headcount Buddy, we collect:
 - **Consent state** — when you opted in (`START`) and, if applicable, when you opted out (`STOP`).
 - **RSVP and attendance data** — your responses to event invitations (yes, no, etc.) and any free-text notes you include.
 - **Team membership** — which team(s) you belong to, and your role (organizer, player).
+- **Email address** — only if you give it to us, so we can send you calendar invites for your events.
 - **Gender** — for Mixed teams, so we can balance Mixed courts. Your organizer gives it to us. For teams that were linked to PixieNet, we kept the gender PixieNet had sent us, and your organizer can change it.
 - **Availability and match details** — when you have said you are free to play, and the lineups and scores you or your teammates report to us.
 - **Playing history from public sources** — for tennis, we may use league records from public sources: match results, lineups, team rosters and schedules, the rating levels published with them, and ratings computed from them. There is no shared ID between our records and those public records, so we match you to yours by name and team; if we have matched you to the wrong person, tell us and we will fix it. This covers players who do not use Headcount Buddy too — for example, opponents named in a match report — and they can use the rights below by emailing us. Headcount Buddy is not affiliated with the USTA.
@@ -69,7 +70,7 @@ We do not share your data with anyone else. We do not share it for marketing pur
 
 ## Data from our former partner, PixieNet
 
-Until November 30, 2026, some USTA league teams subscribed to Headcount Buddy through our partner platform PixieNet, and for those teams we exchanged the coordination data that earlier versions of this policy described. That partnership has ended. Since November 30, 2026, nothing is shared between us and PixieNet about any team or player, and on that date we deleted the email addresses and PixieNet account ids PixieNet sent us for members of linked teams. We are deleting the league records PixieNet supplied and will finish by December 31, 2026. We kept each member's name, phone number and gender, which the team uses to coordinate; what we hold about them is now what "What we collect" describes for everyone. Data PixieNet holds about you is governed by PixieNet's own policies; ask them directly for a copy or deletion.
+Until November 30, 2026, some USTA league teams subscribed to Headcount Buddy through our partner platform PixieNet, and for those teams we exchanged the coordination data that earlier versions of this policy described. That partnership has ended. Since November 30, 2026, nothing is shared between us and PixieNet about any team or player, and we are deleting what PixieNet sent us — the PixieNet account ids that linked your account and your team to theirs, the email addresses it supplied, the records of what we sent each other, and the league records it supplied — and will finish by December 31, 2026. We keep the record that you agreed to receive our texts, because it is our evidence of your consent. We kept each member's name, phone number and gender, which the team uses to coordinate; what we hold about them is now what "What we collect" describes for everyone. Data PixieNet holds about you is governed by PixieNet's own policies; ask them directly for a copy or deletion.
 
 ## Retention
 
