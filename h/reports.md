@@ -81,10 +81,9 @@ Each link is personal to the person it was sent to. Open your own link — if so
 The reports use an analytical model to estimate each pair's chance of winning their court. Here's what that model takes into account — and what it can't see.
 
 **What it looks at:**
-- Each player's dynamic rating, adjusted for recent form (how many games they've won relative to what their rating predicted) and which direction their rating has been moving
-- On a Mixed court, the Mixed rating is used; if that rating hasn't moved in more than 60 days and the player has a more recent Adult rating, the Adult rating steps in
-- How often the two partners have played together, how each player performs as the favorite versus the underdog, how each does when leading or following their partner in terms of relative rating, how recently they've played, and their NTRP level
-- Players without a rating on record are estimated at the average for their gender and NTRP level in the league — and the report marks them clearly as estimated
+- Each player's HCB rating, our own: computed from every match result they have played, every format informing the others, and read against their USTA level, so a player near the top of their level reads near its top. Each player has three: doubles, mixed doubles and singles. They are not USTA ratings or any other site's dynamic rating
+- How often the two partners have played together, how each player does as the favorite or the underdog and when leading or following their partner, how recently they've played, and their NTRP level
+- Players with no results on record yet are estimated at the middle of their NTRP level — and the report marks them clearly as estimated
 
 **Match and sweep odds** — labeled MWP and MSweeP in the reports — combine the individual court chances with other inputs, such as team and location features.
 
