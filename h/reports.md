@@ -108,7 +108,7 @@ The Weekly Report never arrives as a text of its own. When the team's debrief go
 
 ## Scrimmage reports
 
-*For informal groups — no PixieNet account needed.*
+*For informal groups.*
 
 If your group uses Headcount Buddy for scrimmages and the organizer has turned reports on, you get written reports around each scrimmage too.
 
@@ -141,10 +141,10 @@ A lineup is its pairs: the same pairs in a different court order count as the sa
 
 Saved lineups can be deleted (with a few seconds to undo). One saved lineup per match can be marked as the planned lineup — the Lineup Report and the Weekly Report then open from it, and every picker labels it with a star.
 
-Captains and co-captains can save, delete, and mark the planned lineup whether they opened the report from a Headcount Buddy text or from PixieNet. Someone reading a shared link sees the saved lineups but cannot change them.
+Captains and co-captains can save, delete, and mark the planned lineup whether they opened the report from a Headcount Buddy text or from a link. Someone reading a shared link sees the saved lineups but cannot change them.
 
 ---
 
 ## Getting set up
 
-Match reports are part of the PixieNet and Headcount Buddy subscription for USTA league teams — you need a PixieNet account to receive them. Questions, or want to get your team set up? Reach out at **help@headcountbuddy.com**.
+Questions about match reports, or want to get your team set up? Reach out at **help@headcountbuddy.com**.
