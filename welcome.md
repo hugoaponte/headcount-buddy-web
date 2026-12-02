@@ -6,7 +6,7 @@ title: Welcome to Headcount Buddy
 
 Headcount Buddy helps tennis groups and teams organize who is playing: it asks, keeps the count and keeps everyone posted, by text and on the web. There is nothing to install and no account to make.
 
-Headcount Buddy currently serves the **Seattle/Eastside area in Washington, USA**.
+Headcount Buddy currently serves the **Pacific Northwest, USA**.
 
 ## Where you stand
 
