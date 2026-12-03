@@ -6,7 +6,7 @@ title: Headcount Buddy — terms of service
 
 **Last updated:** 2026-12-05 · **Version:** 0.8 (these terms and the [privacy policy](privacy) are versioned together)
 
-**What changed in 0.8:** we now serve the Pacific Northwest, not only the Seattle/Eastside area ("Who can use the service"). These terms cover Player Recruiting, claiming a player profile and the bug-report form on our tennis pages, and say how to credit us when you quote our numbers. They call the numbers we compute for a match "win chances" where they used to say "odds". Nothing else changes.
+**What changed in 0.8:** we now serve the Pacific Northwest, not only the Seattle/Eastside area ("Who can use the service"). These terms cover Player Recruiting, claiming a player profile and the bug-report form on our tennis pages, and say how to credit us when you quote our numbers. They call the numbers we compute for a match "win chances" where they used to say "odds". Features marked Beta are offered without charge during Beta and may later be limited or included in a paid plan, with notice ("Fees and plans"). Nothing else changes.
 
 **What changed in 0.7.1:** prices include sales tax. The "Taxes" line said tax was added on top; nothing is. Nothing else changes.
 
@@ -69,6 +69,7 @@ Using Headcount Buddy on the web is free. Some things cost money. The current pr
 - **Statements and payment.** At the end of each calendar month we issue a statement for that month's fees and, if you have a plan, for the coming month. We text it to you, and it is also available on your schedule page. Payment is due within five days, by Venmo to the account named on the statement, using the reference the statement gives you. Plans do not renew automatically: your next month appears on your statement, and paying it continues the plan. A month of a plan is paid in advance and is not refunded once it has started; you stop a plan by not paying for the next month.
 - **If a statement is not paid.** After the due date, until the fees on the statement are settled, you cannot say yes to new events — by text or on the web — and any plan on the statement lapses. Your existing RSVPs and your history stay. We may decline service to an account whose fees go repeatedly unpaid.
 - **Taxes.** Prices include sales tax; nothing is added to them.
+- **Beta features.** Features marked Beta, including the public Headcount Buddy Intel pages and Player Recruiting, are offered without charge during Beta. We may limit them or include them in a paid plan later, with notice on the plans page.
 - **Changes.** We may change prices and plans with reasonable notice on the plans page and by text to the people affected. A change never applies to a month you have already paid for.
 
 ## Service availability
