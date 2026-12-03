@@ -4,7 +4,9 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-05 · **Version:** 0.7.1 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-05 · **Version:** 0.8 (these terms and the [privacy policy](privacy) are versioned together)
+
+**What changed in 0.8:** we now serve the Pacific Northwest, not only the Seattle/Eastside area ("Who can use the service"). These terms cover Player Recruiting, claiming a player profile and the bug-report form on our tennis pages, and say how to credit us when you quote our numbers. They call the numbers we compute for a match "win chances" where they used to say "odds". Nothing else changes.
 
 **What changed in 0.7.1:** prices include sales tax. The "Taxes" line said tax was added on top; nothing is. Nothing else changes.
 
@@ -22,7 +24,7 @@ These terms govern your use of Headcount Buddy ("the service"), an SMS-based ass
 
 ## Who can use the service
 
-- **Where:** Headcount Buddy is offered to groups and teams in the **Seattle/Eastside area of Washington, USA**. We may decline to serve, or stop serving, a group or team based elsewhere.
+- **Where:** Headcount Buddy is offered to groups and teams in the **Pacific Northwest, USA**. We may decline to serve, or stop serving, a group or team based elsewhere.
 - **Players:** anyone 18 or older with a valid US mobile number whose team organizer has enrolled them and who has texted `START` to opt in.
 - **Organizers:** anyone 18 or older who registers a team. Organizers are responsible for their team's roster, including providing accurate contact information and obtaining informed consent from teammates before enrolling them.
 
@@ -32,7 +34,11 @@ Headcount Buddy sends and receives SMS messages on behalf of your team. Organize
 
 We use AI (large language models) to generate responses and to act on the organizer's behalf in coordinating their group's logistics. The AI is not always right. Organizers should review important communications and decisions, especially around schedule changes, group-wide announcements, or other sensitive matters.
 
-For tennis, we may use league records from public sources — match results, lineups, rosters, and the ratings published with them or computed from them — to balance scrimmages, suggest lineups, and write match and scrimmage reports. Apart from published rating levels, the ratings, odds and pairings we show are our own estimates. They are not official standings, and they do not guarantee how any match will go. Report commentary is partly written by AI; it is opinion, not a statement of fact, and may miss context. **Headcount Buddy is not affiliated with or endorsed by the USTA**, and nothing we show is an official USTA rating, ranking or record. The same is true of the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only and not for betting, and you may tell us about anything on them that concerns you at help@headcountbuddy.com.
+For tennis, we may use league records from public sources — match results, lineups, rosters, and the ratings published with them or computed from them — to balance scrimmages, suggest lineups, and write match and scrimmage reports. Apart from published rating levels, the ratings, win chances and pairings we show are our own estimates. They are not official standings, and they do not guarantee how any match will go. Report commentary is partly written by AI; it is opinion, not a statement of fact, and may miss context. **Headcount Buddy is not affiliated with or endorsed by the USTA**, and nothing we show is an official USTA rating, ranking or record. The same is true of the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only and not for betting, and you may tell us about anything on them that concerns you at help@headcountbuddy.com.
+
+On those pages you can also claim the league record that is yours, say that you are open to a new team, and send us a bug report. Claim only your own record: we may end a claim that is not yours, and close the account that made it. The leagues you list as open to a new team are shown to anyone using Player Recruiting until you take them down. We show no contact details for anyone, and we do not pass yours on. Do not put another person's personal details in a bug report or in a note to us.
+
+You may quote the win chances and HCB ratings we publish if you credit Headcount Buddy and link to the page they come from.
 
 ## What you agree not to do
 
@@ -43,6 +49,7 @@ You agree not to:
 - Reverse-engineer or attempt to disrupt the service.
 - Enroll players who have not given the organizer permission to share their phone number.
 - Misrepresent your identity or affiliation with a team.
+- Claim a player profile that is not your own.
 
 ## Organizers' responsibility for player consent
 
