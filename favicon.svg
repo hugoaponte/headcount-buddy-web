@@ -1,0 +1,6 @@
+<!-- Headcount Buddy's icon, the same on every site of ours: the court-blue
+     tile and the optic dot. Flat shapes only, legible at 16px. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Headcount Buddy">
+  <rect width="64" height="64" rx="14" fill="#2B5CAD"/>
+  <circle cx="32" cy="32" r="13" fill="#D9F24F"/>
+</svg>
