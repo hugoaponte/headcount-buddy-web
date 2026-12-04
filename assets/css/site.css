@@ -38,6 +38,12 @@ body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--f-body
 .nav a.cta{background:var(--court);color:var(--paper);border-bottom:0;border-radius:999px;
   padding:4px 11px;letter-spacing:.01em}
 .nav a.cta:hover{filter:brightness(1.08)}
+/* Two products, two buttons (owner, 2026-12-04: "Web App should be now
+   'HCB Coord' and 'HCB Intel' for the intel"; option D of four): Coord keeps
+   the court blue, Intel is ink with the optic dot its own masthead carries. */
+.nav a.cta.intel{background:var(--ink);color:var(--paper)}
+.nav a.cta.intel::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;
+  background:var(--optic);margin-right:6px;vertical-align:1px}
 
 /* the written page */
 .content h1{font-size:26px;line-height:1.15;letter-spacing:-.02em;margin:0 0 .6rem;font-weight:800;
