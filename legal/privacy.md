@@ -4,7 +4,9 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-12-01 · **Version:** 0.7 (this policy and the [terms of service](terms) are versioned together)
+**Last updated:** 2026-12-05 · **Version:** 0.7.1 (this policy and the [terms of service](terms) are versioned together)
+
+**What changed in 0.7.1:** nothing in this policy. The terms now say that prices include sales tax.
 
 **What changed in 0.7:** the PixieNet partnership ended on November 30, 2026; we delete what PixieNet sent us on December 1, 2026. This policy no longer describes the partnership: its section is replaced by "Data from our former partner, PixieNet", which records what we delete and what we keep. It also says that we hold your email address only if you give it to us, for calendar invites. Nothing else changes.
 
