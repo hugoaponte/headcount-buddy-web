@@ -6,7 +6,7 @@ title: Headcount Buddy — terms of service
 
 **Last updated:** 2026-12-05 · **Version:** 0.9 (these terms and the [privacy policy](privacy) are versioned together)
 
-**What changed in 0.9:** nothing in these terms. The privacy policy now says our public tennis pages are open to search engines.
+**What changed in 0.9:** nothing in these terms. The privacy policy now says our public tennis pages are open to search engines, and how we measure our ads.
 
 **What changed in 0.8:** we now serve the Pacific Northwest, not only the Seattle/Eastside area ("Who can use the service"). These terms cover Player Recruiting, for finding players to play with or a team to play on, claiming a player profile and the bug-report form on our tennis pages, say what Player Recruiting may not be used for and that we may limit how many searches a device can run, and say how to credit us when you quote our numbers. The "Plans" line names Captain for unlimited teams. They call the numbers we compute for a match "win chances" where they used to say "odds". Features marked Beta are offered without charge during Beta and may later be limited or included in a paid plan, with notice ("Fees and plans"). Nothing else changes.
 
