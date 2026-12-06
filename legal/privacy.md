@@ -4,7 +4,9 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-12-05 · **Version:** 0.9 (this policy and the [terms of service](terms) are versioned together)
+**Last updated:** 2026-12-06 · **Version:** 0.10 (this policy and the [terms of service](terms) are versioned together)
+
+**What changed in 0.10:** nothing in this policy. The terms now say plainly that Headcount Buddy has nothing to do with gambling.
 
 **What changed in 0.9:** our public tennis pages are now open to search engines such as Google, so the names, results and estimates on them can appear in search results. Player Recruiting and the recruit cards stay out of search engines. When we correct or remove something on our pages, a search engine may show its earlier copy until it next reads the page. We also advertise Headcount Buddy, on Google and other advertising services, and use their tools on our web pages to see which of our ads work; this policy now says what those services see. They never get your name, your phone number or your messages.
 
