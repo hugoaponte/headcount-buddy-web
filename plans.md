@@ -56,19 +56,21 @@ Not a captain? **Scout** gives you unlimited What-ifs and Player Recruiting on H
 <!-- an HTML table so a phone can show each plan as a card (UX pass 5, Dec 4:
      the founder column sat off screen at 375px); the labels come from data-label -->
 <table class="plans">
-<thead><tr><th>Plan</th><th>Price</th><th>First 3 months if you join in 2026</th></tr></thead>
+<thead><tr><th>Plan</th><th>Price</th><th>Founder*</th></tr></thead>
 <tbody>
-<tr><td data-label="Plan"><b>Web access</b>: managing events, RSVPing, event page, up to 3 schedule imports per quarter</td><td data-label="Price">Free</td><td data-label="First 3 months in 2026">Free</td></tr>
-<tr><td data-label="Plan"><b>Coordination fee</b>: attending events</td><td data-label="Price">$1 per event</td><td data-label="First 3 months in 2026">$1</td></tr>
-<tr><td data-label="Plan"><b>Event Unlimited</b>: no per-event fees at all</td><td data-label="Price">$2.49/month</td><td data-label="First 3 months in 2026">$1.24/month</td></tr>
-<tr><td data-label="Plan"><b>Agent</b>: reply by text in your own words, ask questions, your team's post-match report</td><td data-label="Price">$2.99/month</td><td data-label="First 3 months in 2026">$1.49/month</td></tr>
-<tr><td data-label="Plan"><b>Agent + Event Unlimited</b></td><td data-label="Price">$5.48/month</td><td data-label="First 3 months in 2026">$2.73/month</td></tr>
-<tr><td data-label="Plan"><b>Scout</b>: unlimited What-ifs and Player Recruiting, for you</td><td data-label="Price">$19.99/month</td><td data-label="First 3 months in 2026">$9.99/month</td></tr>
-<tr><td data-label="Plan"><b>Captain</b>: team reports, the lineup tool and unlimited schedule imports for the team, unlimited What-ifs and Player Recruiting, Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="First 3 months in 2026">$12.49/month</td></tr>
-<tr><td data-label="Plan"><b>Captain, unlimited teams</b>: the Captain plan for every team you captain or co-captain, new ones included</td><td data-label="Price">$49.98/month</td><td data-label="First 3 months in 2026">$24.98/month</td></tr>
-<tr><td data-label="Plan"><b>Finding a sub</b>: organizers or captains needing subs to fill a court</td><td data-label="Price">$3 per sub found, paid by whoever asked</td><td data-label="First 3 months in 2026">$3</td></tr>
+<tr><td data-label="Plan"><b>Web access</b>: managing events, RSVPing, event page, up to 3 schedule imports per quarter</td><td data-label="Price">Free</td><td data-label="Founder*">Free</td></tr>
+<tr><td data-label="Plan"><b>Coordination fee</b>: attending events</td><td data-label="Price">$1 per event</td><td data-label="Founder*">$1</td></tr>
+<tr><td data-label="Plan"><b>Event Unlimited</b>: no per-event fees at all</td><td data-label="Price">$2.49/month</td><td data-label="Founder*">$1.24/month</td></tr>
+<tr><td data-label="Plan"><b>Agent</b>: reply by text in your own words, ask questions, your team's post-match report</td><td data-label="Price">$2.99/month</td><td data-label="Founder*">$1.49/month</td></tr>
+<tr><td data-label="Plan"><b>Agent + Event Unlimited</b></td><td data-label="Price">$5.48/month</td><td data-label="Founder*">$2.73/month</td></tr>
+<tr><td data-label="Plan"><b>Scout</b>: unlimited What-ifs and Player Recruiting, for you</td><td data-label="Price">$19.99/month</td><td data-label="Founder*">$9.99/month</td></tr>
+<tr><td data-label="Plan"><b>Captain</b>: team reports, the lineup tool and unlimited schedule imports for the team, unlimited What-ifs and Player Recruiting, Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
+<tr><td data-label="Plan"><b>Captain, unlimited teams</b>: the Captain plan for every team you captain or co-captain, new ones included</td><td data-label="Price">$49.98/month</td><td data-label="Founder*">$24.98/month</td></tr>
+<tr><td data-label="Plan"><b>Finding a sub</b>: organizers or captains needing subs to fill a court, paid by whoever asked</td><td data-label="Price">$3 per sub found</td><td data-label="Founder*">$3</td></tr>
 </tbody>
 </table>
+
+\* Founder price: your first 3 months when you join a plan in 2026.
 
 Prices include sales tax. Headcount Buddy currently serves the Pacific Northwest, USA.
 

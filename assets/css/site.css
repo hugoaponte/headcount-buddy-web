@@ -82,6 +82,12 @@ body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--f-body
    (UX pass 5, Dec 4: the founder column sat off screen at 375px) */
 /* tabular figures widen this font's commas and colons: words keep normal ones */
 .content table.plans td:first-child{font-variant-numeric:normal}
+/* the page's width, the plan's words taking what the prices leave (owner,
+   2026-12-06: the description wider, the two prices narrower) */
+@media (min-width:601px){
+  .content table.plans{display:table;width:100%}
+  .content table.plans th:not(:first-child),.content table.plans td:not(:first-child){width:1%}
+}
 @media (max-width:600px){
   .content table.plans,.content table.plans tbody,.content table.plans tr,.content table.plans td{display:block;width:auto}
   .content table.plans thead{display:none}
