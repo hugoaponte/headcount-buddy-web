@@ -4,7 +4,9 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-05 · **Version:** 0.9 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-06 · **Version:** 0.10 (these terms and the [privacy policy](privacy) are versioned together)
+
+**What changed in 0.10:** we now say plainly that Headcount Buddy has nothing to do with gambling, and that you may not use what we publish for betting. Nothing else changes.
 
 **What changed in 0.9:** Player Recruiting and the What-if may have an allowance per device, which signing in may raise and a Captain subscription removes ("Player Recruiting"). The privacy policy now says our public tennis pages are open to search engines, and how we measure our ads. Nothing else changes.
 
@@ -36,7 +38,7 @@ Headcount Buddy sends and receives SMS messages on behalf of your team. Organize
 
 We use AI (large language models) to generate responses and to act on the organizer's behalf in coordinating their group's logistics. The AI is not always right. Organizers should review important communications and decisions, especially around schedule changes, group-wide announcements, or other sensitive matters.
 
-For tennis, we may use league records from public sources — match results, lineups, rosters, and the ratings published with them or computed from them — to balance scrimmages, suggest lineups, and write match and scrimmage reports. Apart from published rating levels, the ratings, win chances and pairings we show are our own estimates. They are not official standings, and they do not guarantee how any match will go. Report commentary is partly written by AI; it is opinion, not a statement of fact, and may miss context. **Headcount Buddy is not affiliated with or endorsed by the USTA**, and nothing we show is an official USTA rating, ranking or record. The same is true of the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only and not for betting, and you may tell us about anything on them that concerns you at help@headcountbuddy.com.
+For tennis, we may use league records from public sources — match results, lineups, rosters, and the ratings published with them or computed from them — to balance scrimmages, suggest lineups, and write match and scrimmage reports. Apart from published rating levels, the ratings, win chances and pairings we show are our own estimates. They are not official standings, and they do not guarantee how any match will go. Report commentary is partly written by AI; it is opinion, not a statement of fact, and may miss context. **Headcount Buddy is not affiliated with or endorsed by the USTA**, and nothing we show is an official USTA rating, ranking or record. The same is true of the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only. Headcount Buddy has nothing to do with gambling: we do not take, place, arrange or promote bets or wagers of any kind, we offer no prizes, and we do not link to or advertise betting or gambling services. You may tell us about anything on them that concerns you at help@headcountbuddy.com.
 
 **Player Recruiting** lets anyone search the public league records we hold to find players to play with or a team to play on, by league, level, rating and activity. It shows what those records show and our own estimates, on the same terms as our public tennis pages, and it shows no contact details. Where it helps you write a message, such as asking someone to introduce you, you send it yourself; we send nothing for you. We may give each device an allowance of searches, and of What-ifs on our tennis pages, for a day or a week; when you reach it, the page tells you, and you can come back later. Signing in may give you a larger allowance; a Captain subscription removes it, for as long as the subscription lasts.
 
@@ -55,6 +57,7 @@ You agree not to:
 - Misrepresent your identity or affiliation with a team.
 - Claim a player profile that is not your own.
 - Use Player Recruiting for anything but finding players to play with or a team to play on — for example, to harass anyone, to copy or republish its records in bulk, or to run automated searches or get around its limits.
+- Use our win chances, ratings, reports or other content for betting or gambling, or in connection with any betting or gambling service.
 
 ## Organizers' responsibility for player consent
 
