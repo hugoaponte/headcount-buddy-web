@@ -4,7 +4,9 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-06 · **Version:** 0.10 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-07 · **Version:** 0.11 (these terms and the [privacy policy](privacy) are versioned together)
+
+**What changed in 0.11:** Player Recruiting is now called Player Search. Nothing else changes.
 
 **What changed in 0.10:** we now say plainly that Headcount Buddy has nothing to do with gambling, and that you may not use what we publish for betting. Nothing else changes.
 
@@ -40,9 +42,9 @@ We use AI (large language models) to generate responses and to act on the organi
 
 For tennis, we may use league records from public sources — match results, lineups, rosters, and the ratings published with them or computed from them — to balance scrimmages, suggest lineups, and write match and scrimmage reports. Apart from published rating levels, the ratings, win chances and pairings we show are our own estimates. They are not official standings, and they do not guarantee how any match will go. Report commentary is partly written by AI; it is opinion, not a statement of fact, and may miss context. **Headcount Buddy is not affiliated with or endorsed by the USTA**, and nothing we show is an official USTA rating, ranking or record. The same is true of the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only. Headcount Buddy has nothing to do with gambling: we do not take, place, arrange or promote bets or wagers of any kind, we offer no prizes, and we do not link to or advertise betting or gambling services. You may tell us about anything on them that concerns you at help@headcountbuddy.com.
 
-**Player Recruiting** lets anyone search the public league records we hold to find players to play with or a team to play on, by league, level, rating and activity. It shows what those records show and our own estimates, on the same terms as our public tennis pages, and it shows no contact details. Where it helps you write a message, such as asking someone to introduce you, you send it yourself; we send nothing for you. We may give each device an allowance of searches, and of What-ifs on our tennis pages, for a day or a week; when you reach it, the page tells you, and you can come back later. Signing in may give you a larger allowance; a Captain subscription removes it, for as long as the subscription lasts.
+**Player Search** lets anyone search the public league records we hold to find players to play with or a team to play on, by league, level, rating and activity. It shows what those records show and our own estimates, on the same terms as our public tennis pages, and it shows no contact details. Where it helps you write a message, such as asking someone to introduce you, you send it yourself; we send nothing for you. We may give each device an allowance of searches, and of What-ifs on our tennis pages, for a day or a week; when you reach it, the page tells you, and you can come back later. Signing in may give you a larger allowance; a Captain subscription removes it, for as long as the subscription lasts.
 
-On those pages you can also claim the league record that is yours, say that you are open to a new team, and send us a bug report. Claim only your own record: we may end a claim that is not yours, and close the account that made it. The leagues you list as open to a new team are shown to anyone using Player Recruiting until you take them down. We show no contact details for anyone, and we do not pass yours on. Do not put another person's personal details in a bug report or in a note to us.
+On those pages you can also claim the league record that is yours, say that you are open to a new team, and send us a bug report. Claim only your own record: we may end a claim that is not yours, and close the account that made it. The leagues you list as open to a new team are shown to anyone using Player Search until you take them down. We show no contact details for anyone, and we do not pass yours on. Do not put another person's personal details in a bug report or in a note to us.
 
 You may quote the win chances and HCB ratings we publish if you credit Headcount Buddy and link to the page they come from.
 
@@ -56,7 +58,7 @@ You agree not to:
 - Enroll players who have not given the organizer permission to share their phone number.
 - Misrepresent your identity or affiliation with a team.
 - Claim a player profile that is not your own.
-- Use Player Recruiting for anything but finding players to play with or a team to play on — for example, to harass anyone, to copy or republish its records in bulk, or to run automated searches or get around its limits.
+- Use Player Search for anything but finding players to play with or a team to play on — for example, to harass anyone, to copy or republish its records in bulk, or to run automated searches or get around its limits.
 - Use our win chances, ratings, reports or other content for betting or gambling, or in connection with any betting or gambling service.
 
 ## Organizers' responsibility for player consent
@@ -77,7 +79,7 @@ Using Headcount Buddy on the web is free. Some things cost money. The current pr
 - **Statements and payment.** At the end of each calendar month we issue a statement for that month's fees and, if you have a plan, for the coming month. We text it to you, and it is also available on your schedule page. Payment is due within five days, by Venmo to the account named on the statement, using the reference the statement gives you. Plans do not renew automatically: your next month appears on your statement, and paying it continues the plan. A month of a plan is paid in advance and is not refunded once it has started; you stop a plan by not paying for the next month.
 - **If a statement is not paid.** After the due date, until the fees on the statement are settled, you cannot say yes to new events — by text or on the web — and any plan on the statement lapses. Your existing RSVPs and your history stay. We may decline service to an account whose fees go repeatedly unpaid.
 - **Taxes.** Prices include sales tax; nothing is added to them.
-- **Beta features.** Features marked Beta, including the public Headcount Buddy Intel pages and Player Recruiting, are offered without charge during Beta. We may limit them or include them in a paid plan later, with notice on the plans page.
+- **Beta features.** Features marked Beta, including the public Headcount Buddy Intel pages and Player Search, are offered without charge during Beta. We may limit them or include them in a paid plan later, with notice on the plans page.
 - **Changes.** We may change prices and plans with reasonable notice on the plans page and by text to the people affected. A change never applies to a month you have already paid for.
 
 ## Service availability

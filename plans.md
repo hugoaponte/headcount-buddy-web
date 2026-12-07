@@ -45,11 +45,11 @@ The texting assistant, where you reply in your own words and get instant answers
 
 Your own post-match report and the scrimmage reports stay free. Your team's post-match report comes with the Agent plan. 
 
-Captains can take the **Captain** plan for the team: the Lineup report before each match, the Weekly report, every post-match report, the lineup tool, unlimited schedule imports, and unlimited What-ifs and Player Recruiting on Headcount Buddy Intel — $24.99/month per team, $12.49 for the first 3 months in 2026, paid by the captain. It includes the Agent plan for the team's captains and co-captains, and no coordination fees on the team's own events. The captain can share the reports with anyone. Captains of more than one team can take **Captain for unlimited teams** instead: every team they captain or co-captain, new ones included. With Captain for one team, you tell us the team after you pay, this season's or next.
+Captains can take the **Captain** plan for the team: the Lineup report before each match, the Weekly report, every post-match report, the lineup tool, unlimited schedule imports, and unlimited What-ifs and Player Search on Headcount Buddy Intel — $24.99/month per team, $12.49 for the first 3 months in 2026, paid by the captain. It includes the Agent plan for the team's captains and co-captains, and no coordination fees on the team's own events. The captain can share the reports with anyone. Captains of more than one team can take **Captain for unlimited teams** instead: every team they captain or co-captain, new ones included. With Captain for one team, you tell us the team after you pay, this season's or next.
 
-## Scout: unlimited What-ifs and Player Recruiting
+## Scout: unlimited What-ifs and Player Search
 
-Not a captain? **Scout** gives you unlimited What-ifs and Player Recruiting on Headcount Buddy Intel, for you alone — $19.99/month, $9.99 for the first 3 months in 2026. Captain includes it.
+Not a captain? **Scout** gives you unlimited What-ifs and Player Search on Headcount Buddy Intel, for you alone — $19.99/month, $9.99 for the first 3 months in 2026. Captain includes it.
 
 ## Plans
 
@@ -63,8 +63,8 @@ Not a captain? **Scout** gives you unlimited What-ifs and Player Recruiting on H
 <tr><td data-label="Plan"><b>Event Unlimited</b>: no per-event fees at all</td><td data-label="Price">$2.49/month</td><td data-label="Founder*">$1.24/month</td></tr>
 <tr><td data-label="Plan"><b>Agent</b>: reply by text in your own words, ask questions, your team's post-match report</td><td data-label="Price">$2.99/month</td><td data-label="Founder*">$1.49/month</td></tr>
 <tr><td data-label="Plan"><b>Agent + Event Unlimited</b></td><td data-label="Price">$5.48/month</td><td data-label="Founder*">$2.73/month</td></tr>
-<tr><td data-label="Plan"><b>Scout</b>: unlimited What-ifs and Player Recruiting, for you</td><td data-label="Price">$19.99/month</td><td data-label="Founder*">$9.99/month</td></tr>
-<tr><td data-label="Plan"><b>Captain</b>: team reports, the lineup tool and unlimited schedule imports for the team, unlimited What-ifs and Player Recruiting, Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
+<tr><td data-label="Plan"><b>Scout</b>: unlimited What-ifs and Player Search, for you</td><td data-label="Price">$19.99/month</td><td data-label="Founder*">$9.99/month</td></tr>
+<tr><td data-label="Plan"><b>Captain</b>: team reports, the lineup tool and unlimited schedule imports for the team, unlimited What-ifs and Player Search, Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
 <tr><td data-label="Plan"><b>Captain, unlimited teams</b>: the Captain plan for every team you captain or co-captain, new ones included</td><td data-label="Price">$49.98/month</td><td data-label="Founder*">$24.98/month</td></tr>
 <tr><td data-label="Plan"><b>Finding a sub</b>: organizers or captains needing subs to fill a court, paid by whoever asked</td><td data-label="Price">$3 per sub found</td><td data-label="Founder*">$3</td></tr>
 </tbody>
