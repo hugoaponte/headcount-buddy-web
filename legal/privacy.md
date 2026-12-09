@@ -4,7 +4,9 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-12-07 · **Version:** 0.11 (this policy and the [terms of service](terms) are versioned together)
+**Last updated:** 2026-12-09 · **Version:** 0.12 (this policy and the [terms of service](terms) are versioned together)
+
+**What changed in 0.12:** nothing in this policy. The terms now say finding a substitute for an open group's event is free.
 
 **What changed in 0.11:** Player Recruiting is now called Player Search. Nothing else changes.
 

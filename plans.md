@@ -33,7 +33,7 @@ Saying yes to an open-group or pickup event costs $1 once the event is held. Sub
 
 Organizers pay nothing on their own events within the group. USTA team members pay nothing on their own team's events this season. On a team with the **Captain** plan, the team's members pay no coordination fee on the team's events — any kind of group.
 
-Finding a sub from outside the group costs $3 per sub found, paid by whoever asked. The sub pays the usual $1 coordination fee.
+Finding a sub from outside a USTA team costs $3 per sub found, paid by whoever asked; for an open group's event it is free. The sub pays the usual $1 coordination fee.
 
 Event Unlimited add-on removes the coordination fee, more below in the plans section.
 
@@ -66,7 +66,7 @@ Not a captain? **Scout** gives you unlimited What-ifs and Player Search on Headc
 <tr><td data-label="Plan"><b>Scout</b>: unlimited What-ifs and Player Search, for you</td><td data-label="Price">$19.99/month</td><td data-label="Founder*">$9.99/month</td></tr>
 <tr><td data-label="Plan"><b>Captain</b>: team reports, the lineup tool and unlimited schedule imports for the team, unlimited What-ifs and Player Search, Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
 <tr><td data-label="Plan"><b>Captain, unlimited teams</b>: the Captain plan for every team you captain or co-captain, new ones included</td><td data-label="Price">$49.98/month</td><td data-label="Founder*">$24.98/month</td></tr>
-<tr><td data-label="Plan"><b>Finding a sub</b>: organizers or captains needing subs to fill a court, paid by whoever asked</td><td data-label="Price">$3 per sub found</td><td data-label="Founder*">$3</td></tr>
+<tr><td data-label="Plan"><b>Finding a sub</b>: USTA captains filling a court, paid by whoever asked</td><td data-label="Price">$3 per sub found</td><td data-label="Founder*">$3</td></tr>
 </tbody>
 </table>
 
