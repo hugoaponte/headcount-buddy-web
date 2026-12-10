@@ -4,7 +4,9 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-09 · **Version:** 0.12 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-10 · **Version:** 0.13 (these terms and the [privacy policy](privacy) are versioned together)
+
+**What changed in 0.13:** nothing in these terms. The privacy policy now says we also advertise on Meta (Facebook and Instagram) and keep the name of the campaign that brought you.
 
 **What changed in 0.12:** finding a substitute for an open group's event is free; the substitute-finding fee applies to USTA teams only. Nothing else changes.
 
