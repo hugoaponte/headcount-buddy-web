@@ -1,6 +1,6 @@
 # Sharing the load: co-organizers and event owners
 
-Running a team takes more than one person. Whether you need someone to cover a single game while you're away, or you want a trusted co-organizer who can handle everything you can handle, Headcount Buddy makes it easy to share authority — all over SMS.
+Running a team takes more than one person. Whether you need someone to cover a single game while you're away, or you want a trusted co-organizer who can handle everything you can handle, Headcount Buddy makes it easy to share authority, all over SMS.
 
 ---
 
@@ -11,13 +11,13 @@ Running a team takes more than one person. Whether you need someone to cover a s
 | Give one person full authority over your whole team | Make them a **co-organizer** |
 | Hand off just one event to someone | Make them the **event owner** |
 
-Both work the same way: text Headcount Buddy and it takes care of the rest — including letting the new person know.
+For both, text Headcount Buddy and it takes care of the rest, including letting the new person know.
 
 ---
 
 ## Making someone a co-organizer
 
-A co-organizer has the same authority you do over your entire team. They can manage any event, edit the roster, handle payment settings, and reach out to players — everything. This is the right choice when you want a deputy who can step in for anything, not just one game.
+A co-organizer has the same authority you do over your entire team. They can manage any event, edit the roster, change team payment, and reach out to players. This is the right choice when you want a deputy who can step in for anything, not just one game.
 
 **Because this is full team-wide authority, Headcount Buddy will check with you before making it official.**
 
@@ -25,7 +25,7 @@ A co-organizer has the same authority you do over your entire team. They can man
 
 > **You:** Hey, can you make Sarah my co-organizer? She's going to help me run things this season.
 >
-> **Headcount Buddy:** Just so you know — making Sarah a co-organizer gives her full authority over your whole team: every event, the roster, payment settings, and player outreach. Same level as you. Want to go ahead?
+> **Headcount Buddy:** Just so you know, making Sarah a co-organizer gives her full authority over your whole team: every event, the roster, payment, and player outreach. Same level as you. Want to go ahead?
 >
 > **You:** Yep, let's do it.
 >
@@ -35,29 +35,29 @@ Sarah gets a text from Headcount Buddy letting her know she's been added.
 
 ### A few things to know
 
-- **Removing someone is instant, no confirmation needed.** Just tell Headcount Buddy you want to remove their co-organizer status and it's done.
+- **Removing someone needs no confirmation.** Just tell Headcount Buddy you want to remove their co-organizer status and it's done.
 
 > **You:** Please remove Sarah as co-organizer.
 >
-> **Headcount Buddy:** Done — Sarah is no longer a co-organizer.
+> **Headcount Buddy:** Done. Sarah is no longer a co-organizer.
 
 ---
 
 ## Handing off a single event
 
-Sometimes you just need one person to run one game — maybe you'll be traveling the night of Thursday's practice, or a teammate offered to take point on the season opener. You can hand off ownership of a specific event without giving that person any broader authority over your team.
+Sometimes you just need one person to run one game. Maybe you'll be traveling the night of Thursday's practice, or a teammate offered to take point on the season opener. You can hand off ownership of a specific event without giving that person any broader authority over your team.
 
-The event owner receives all the operational alerts for that event — things like headcount updates — instead of you.
+The event owner gets the alerts for that event, such as headcount alerts, instead of you.
 
 > **You:** Can you make Marcus the owner of Thursday's practice? He's running it while I'm out of town.
 >
-> **Headcount Buddy:** Got it — Marcus is now the owner of Thursday's practice. He'll get all the alerts for that one. I've sent him a heads-up.
+> **Headcount Buddy:** Got it. Marcus is now the owner of Thursday's practice. He'll get the alerts for that one. I've sent him a heads-up.
 
 Marcus gets a text letting him know he's in charge of that event.
 
 ### Things to keep in mind
 
-- **Event handoff doesn't change anyone's team role.** Marcus is still just a teammate — he just manages that one event.
+- **Event handoff doesn't change anyone's team role.** Marcus is still just a teammate. He just manages that one event.
 - **Either you or the current event owner can hand off the event** to someone else on the roster.
 - The person you hand off to must already be on your team.
 
@@ -79,7 +79,7 @@ Marcus gets a text letting him know he's in charge of that event.
 
 ## Asking to be added as a co-organizer
 
-If you're a teammate who'd like to be given co-organizer status, you can ask Headcount Buddy to pass that request to your organizer — it will deliver your message directly.
+If you're a teammate who'd like to be given co-organizer status, you can ask Headcount Buddy to pass that request to your organizer. It will deliver your message directly.
 
 > **You:** Can you ask Hugo to add me as a co-organizer?
 >
@@ -91,7 +91,7 @@ Hugo gets your request and can follow up with you directly.
 
 ## Sending a message to your organizer or teammates
 
-Need to get a word to the organizer about something Headcount Buddy can't handle itself — or pass along a note to a teammate? Just ask and Headcount Buddy will deliver your message in your own words.
+Need to get a word to the organizer, or pass along a note to a teammate? Just ask and Headcount Buddy will deliver your message in your own words.
 
 **Reaching your organizer:**
 
@@ -105,7 +105,7 @@ Need to get a word to the organizer about something Headcount Buddy can't handle
 >
 > **Headcount Buddy:** Sent to Marcus: "Can you get there early to set up?"
 
-**Reaching everyone who's in for an event** (organizers will see a preview first before it goes out):
+**Reaching everyone who's in for an event** (you'll see a preview first before it goes out):
 
 > **You:** Let everyone who's in for Saturday know to bring a water bottle.
 >
@@ -115,7 +115,7 @@ Need to get a word to the organizer about something Headcount Buddy can't handle
 >
 > **Headcount Buddy:** Sent!
 
-**Reaching your whole team** (organizers will see a preview first before it goes out):
+**Reaching your whole team** (you'll see a preview first before it goes out):
 
 > **You:** Let everyone know practice location changed to the north courts.
 >
@@ -125,7 +125,7 @@ Need to get a word to the organizer about something Headcount Buddy can't handle
 >
 > **Headcount Buddy:** Sent!
 
-**Reaching a small group by name** (organizers will see a preview first before it goes out):
+**Reaching a small group by name:**
 
 > **You:** Can you message Alice, Dongmin, and Kris that we need them at 8am?
 >
@@ -137,8 +137,8 @@ Need to get a word to the organizer about something Headcount Buddy can't handle
 
 A few things to keep in mind:
 - Messages are delivered in your own words, attributed to you.
-- You can leave specific people out of a team or event send — just say who to skip.
-- This is for passing along a note — RSVPs, reminders, and headcount requests have their own dedicated tools.
+- You can leave specific people out of a team or event send. Just say who to skip.
+- This is for passing along a note. RSVPs, reminders, and headcount requests have their own dedicated features.
 - Phone numbers can't be passed through messages.
 - If a message is held until morning due to quiet hours, Headcount Buddy will tell you when it will go out.
 
