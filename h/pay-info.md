@@ -1,12 +1,12 @@
 # Sharing Payment Info
 
-Headcount Buddy helps you get payment instructions to the right people — fast, without you having to copy-paste handles into individual texts. It does **not** process money, calculate splits, track who has paid, or hold any funds. Think of it as your assistant passing along your "here's who owes what and where to send it" message so you don't have to.
+Headcount Buddy helps you get payment instructions to the right people, fast, without you having to copy-paste handles into individual texts. It does **not** process money, calculate splits, track who has paid, or hold any funds. Think of it as your assistant passing along your "here's who owes what and where to send it" message so you don't have to.
 
 ---
 
 ## How it works in plain English
 
-After an event wraps up, your assistant can text every confirmed attendee the payment details you've set up — your Venmo or Zelle handle, the amount owed, whatever you want to say. You approve the list before anything goes out. Players who haven't consented to SMS are automatically skipped.
+After an event wraps up, your assistant can text everyone who was in for it the payment details you've set up: your Venmo or Zelle handle, the amount owed, whatever you want to say. You see the exact text and who would get it before anything goes out.
 
 ---
 
@@ -28,7 +28,7 @@ You only have to do this once per team. After that it applies to every event unl
 >
 > **Headcount Buddy:** Saved. I'll use those as the default "where to send" for your team's payment messages.
 
-If you don't set a custom "where to send," the assistant automatically pulls your Venmo and Zelle handles from your profile — so you never have to repeat yourself.
+If you don't set a custom "where to send," the assistant automatically pulls your Venmo and Zelle handles from your profile, so you never have to repeat yourself.
 
 ### As an organizer: save your Venmo or Zelle to your profile
 
@@ -66,11 +66,11 @@ Maybe this Saturday's game has a different cost, or you want cash only. You can 
 >
 > **Headcount Buddy:** Noted. I'll tell players to pay you cash at the courts for Saturday's event.
 
-**Changing who collects:**
+**Someone else collecting:**
 
-> **You:** Actually, Steven is collecting for Saturday, not me
+> **You:** Actually, players should pay Steven at the courts for Saturday
 >
-> **Headcount Buddy:** Got it — I'll relay payment instructions to everyone except Steven, and they'll know to pay him.
+> **Headcount Buddy:** Got it — for Saturday's event I'll tell players to pay Steven at the courts.
 
 ---
 
@@ -98,13 +98,13 @@ After an event, your assistant may check in with you about sending payment instr
 
 **Your assistant reaches out first:**
 
-> **Headcount Buddy:** Sunday's practice is done — want me to send payment instructions to the 6 players who showed up? The message would include your $8/person note and your Venmo @carlos-tennis. Here's who's on the list:
-> • Maya (confirmed)
-> • Devon (confirmed)
-> • Priya (confirmed)
-> • Sam (confirmed)
-> • Jordan (confirmed)
-> • Reese (confirmed)
+> **Headcount Buddy:** Sunday's practice is done — want me to send payment instructions to the 6 players who were in? The message would include your $8/person note and your Venmo @carlos-tennis. Here's who's on the list:
+> • Maya
+> • Devon
+> • Priya
+> • Sam
+> • Jordan
+> • Reese
 >
 > Good to go, or any changes?
 
@@ -118,27 +118,17 @@ Each of those players then receives a message like:
 
 > **Headcount Buddy → Maya:** Hey Maya — Carlos asked me to pass along: Court fee is $8 per person. You can send it to Venmo @carlos-tennis or Zelle 786-555-0101. Thanks!
 
-**Players who haven't consented to SMS** are automatically skipped — the assistant will tell you exactly which names couldn't be reached so you can follow up with them directly.
+**Subs are included too:** If a player subbed in from another team, they'll be included in the relay just like anyone else who was in.
 
-**Subs are included too:** If a player subbed in from another team, they'll be included in the relay just like any other confirmed attendee.
+**Adding someone at confirmation time:** If you want to add a player to the list when you're confirming, including someone from another team you organize or someone who wasn't on this event's roster, just say so (e.g. "add Steve too") and the assistant will include them.
 
-**Including a player from another team you organize:**
+**You always see the message before it goes out.** Even if you've already asked the assistant to send the payment info (e.g. "send the payment info"), it first shows you the exact text and who would get it. Your next message is the go-ahead: "good to go," or a change like "just Sara and Victor." Then it sends.
 
-If you organize more than one team, you can also include a player who is rostered on one of your other teams. Just let the assistant know, and it will reach them using their account.
+**If it's during quiet hours,** the assistant will tell you when the message will reach your players rather than saying it has gone out.
 
-**Adding someone at confirmation time:**
+**Sending after an event that's already happened works just fine.** Payment after the game is the whole point. Once you've seen the preview and say "send it," it goes out.
 
-If you want to add a player to the payment list when you're confirming — even one not on this event's roster — just say so (e.g. "add Steve too") and the assistant will include them.
-
-**If you've already told the assistant to send the payment info** (e.g. "send the payment info" or "go ahead"), that counts as your approval — it relays immediately and reports back who got it. It won't show you the list again and ask a second time.
-
-**The assistant will only tell you a message was sent if it was actually sent to that player.** If someone is listed as "couldn't reach," it means they didn't receive the message. You'll always get the exact names in each bucket so you know precisely who to follow up with if needed.
-
-**Payment always goes to the collector — the person whose Venmo or Zelle is in the relayed message.** If you exclude someone from the recipient list because they already covered a cost or are owed money, that only removes them as a recipient. It does not redirect payments to them. The collector named in the message is always the one players should pay.
-
-**Sending after an event that's already happened** is the normal case — the assistant won't treat a past event as a reason to double-check or hold back. If you say "send it," it sends.
-
-**You can also send the payment message in your own words.** When the assistant shows you the preview, you can reply with whatever you want players to receive instead, and it will go out exactly as you wrote it.
+**You can also send the payment message in your own words.** When the assistant shows you the preview, you can reply with whatever you want players to receive instead. A correction is just another message.
 
 ---
 
@@ -158,11 +148,11 @@ Your assistant will send a brief follow-up if you haven't acted on the payment c
 
 | The assistant handles | Stays with you |
 |---|---|
-| Relaying your payment instructions to confirmed players | Deciding what to charge |
+| Relaying your payment instructions to the people who were in | Deciding what to charge |
 | Including your Venmo / Zelle automatically | Following up with players who haven't paid |
-| Confirming the attendee list with you before sending | Handling disputes or partial payments |
-| Skipping players without SMS consent | Tracking who has actually paid |
-| One-time overrides for amount or method | Any actual money movement |
+| Showing you the message and recipients before sending | Handling disputes or partial payments |
+| One-time overrides for amount or method | Tracking who has actually paid |
+| Nudging you if you haven't responded | Any actual money movement |
 
 ---
 

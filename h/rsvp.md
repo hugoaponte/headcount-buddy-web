@@ -44,10 +44,9 @@ Not sure yet? Say so honestly — it helps your organizer plan.
 
 | What you say | How it's counted |
 |---|---|
-| "Maybe" / "not sure yet" | Soft answer — organizer knows you might show |
-| "Probably yes" / "I should be able to make it" | Leaning yes — counted as likely available |
+| "Maybe" / "not sure yet" / "probably" / "I'll try" | Maybe — organizer knows you might show, but you're not counted yet |
 | "Probably can't" / "don't count on me" | Leaning no — organizer won't count on you |
-| "Only if you need me" / "I can fill in" | Available as a backup — flexible to drop |
+| "Only if you need me" / "I can fill in" | Available as a backup — counted, but first to be released |
 
 You can always change your answer later (see below).
 
@@ -111,7 +110,7 @@ If you've ever told Headcount Buddy you're away for a stretch — "I'm traveling
 
 > **Headcount Buddy:** Hey — you mentioned you're away this week, so I've marked you as out for Saturday's match. Just reply to change it if your plans shifted.
 
-One word reply and you're back in. Your organizer sees the change instantly.
+One word reply and you're back in.
 
 Flip side: if you told Headcount Buddy you're free on a particular day and an event lands then, it may reach out to offer to put you down as a yes. You're never marked as attending without saying yes yourself.
 
@@ -125,7 +124,7 @@ Sometimes an organizer on a different team might offer you a one-off spot when t
 >
 > **You:** Sure, I'm in
 >
-> **Headcount Buddy:** You're set — I've let them know you're coming. See you Sunday!
+> **Headcount Buddy:** You're set — you're down for Sunday at 10 am. See you there!
 
 If someone else grabbed the spot before you replied, Headcount Buddy will let you know warmly:
 
@@ -135,13 +134,13 @@ If someone else grabbed the spot before you replied, Headcount Buddy will let yo
 
 ## A few things worth knowing
 
-**Your answer is only saved when Headcount Buddy confirms it.** If you text but don't get a confirmation back, your RSVP hasn't been recorded — try again or email us at help@headcountbuddy.com.
+**Look for the confirmation.** Headcount Buddy's reply tells you what was recorded. If you don't see one, text again or email us at help@headcountbuddy.com.
 
 **Your organizer can RSVP on your behalf** if you asked them to, or if they're entering a group reply ("everyone's in"). When that happens, Headcount Buddy will text you to let you know what was recorded.
 
 **If your organizer updated your RSVP, you'll hear about it.** Headcount Buddy sends you a notice whenever an organizer changes your RSVP, so you're never left wondering what's on file.
 
-**You never need to install anything.** Headcount Buddy works entirely from the phone number your organizer has for you. That's it.
+**You never need to install anything.** Headcount Buddy works entirely over text. That's it.
 
 ---
 
