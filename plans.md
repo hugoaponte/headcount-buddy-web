@@ -4,13 +4,8 @@ title: Headcount Buddy Plans
 
 {% comment %}
 Plans page, published at headcountbuddy.com/plans (short link hcb.onl/plans).
-     Owner's terms, 2026-11-08; rebuilt around the plans on 2026-12-14 (owner):
-     what is free and the coordination fee first, the table, each plan, how to
-     pay, and what changed in November 2026 last. No league is named. Monthly
-     amounts live in the table only; the $1 coordination fee is the one amount
-     the text states. No schedule import: how it will work is not decided.
-     The owner's read of the draft, same day: the plan is the "AI Agent", the
-     2026 offer is the "Founder discount", each answer starts its own line.
+Monthly amounts live in the table only; the $1 coordination fee is the one
+amount the text states.
 {% endcomment %}
 
 # Headcount Buddy Plans
