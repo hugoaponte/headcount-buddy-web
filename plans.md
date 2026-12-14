@@ -1,72 +1,68 @@
 ---
-title: What's changing at Headcount Buddy
+title: Headcount Buddy Plans
 ---
 
-<!-- Plans page (owner's terms, 2026-11-08), published at headcountbuddy.com/plans
-     (short link hcb.onl/plans). Items in [brackets] are still to confirm. -->
+<!-- Plans page, published at headcountbuddy.com/plans (short link hcb.onl/plans).
+     Owner's terms, 2026-11-08; rebuilt around the plans on 2026-12-14 (owner):
+     what is free and the coordination fee first, the table, each plan, how to
+     pay, and what changed in November 2026 last. No league is named. Monthly
+     amounts live in the table only; the $1 coordination fee is the one amount
+     the text states. No schedule import: how it will work is not decided. -->
 
-# What's changing at Headcount Buddy
+# Headcount Buddy Plans
 
-Until now the team behind Headcount Buddy has covered every cost of running it: the servers, the text messages and the AI. To keep the service going and keep adding to it, we need to cover at least our basic costs from here on.
+- **The web is free.**
+- **Coordination fee:** $1 to join an event outside your league team.
+- **Monthly plans** add the texting assistant, team reports and scouting tools.
+- **Join a plan in 2026:** 50% off your first 3 months.
 
-In short:
+## What is free?
 
-- **The web stays free.**
-- **From Nov 16, 2026:** $1 when you play an open-group event, or sub into any team.
-- **From Dec 1, 2026:** $2.99 a month to text the assistant.
+Using the web is free:
 
-You still get texts with the links you need. Join a plan in 2026 to be a founder member: half price for the first 3 months.
-
-## What stays free
-
-Using the web stays free:
 - Creating and organizing events
-- RSVPs, availability and event pages
-- Player reports (beta)
-- Importing your team's schedule by pasting it or uploading a screenshot, up to 3 imports per quarter
-- Sub offers and open spots: they still reach you by text, with a link to claim the spot
+- Tracking your RSVPs, managing availability and event pages
+- Player post-match reports
+- Scrimmage reports
+- Sub offers and open spots: they reach you by text, with a link to claim the spot
 - Texts with the web links you need for the above
 
-## From Nov 16, coordination fees
+Not included: the **coordination fee** ($1 per event) to join events outside your league team. [See below](#coordination-fee).
 
-Saying yes to an open-group or pickup event costs $1 once the event is held. Subbing into any team's event — a USTA team included — costs the same $1. Cancelled events don't carry a coordination fee. An event that isn't cancelled counts as held, so a yes you don't show up for still gets a fee.
+## Coordination fee
 
-Organizers pay nothing on their own events within the group. USTA team members pay nothing on their own team's events this season. On a team with the **Captain** plan, the team's members pay no coordination fee on the team's events — any kind of group.
+- **Joining an event someone else hosts, outside your league team:** $1. That is an open group's game, or subbing into another team.
+- **Your own league team's events:** no fee.
+- **An event you host:** free for you.
+- **A cancelled event:** no fee.
+- **A yes you don't show up for:** the fee still applies. An event that isn't cancelled counts as held.
+- **A group on the Captain plan:** no fee for its members on the group's events.
+- **Event Unlimited:** no fee on any event you join.
 
-Finding a sub from outside a USTA team costs $3 per sub found, paid by whoever asked; for an open group's event it is free. The sub pays the usual $1 coordination fee.
+Finding a sub:
 
-Event Unlimited add-on removes the coordination fee, more below in the plans section.
-
-## From Dec 1: the Agent plan
-
-The texting assistant, where you reply in your own words and get instant answers, becomes the Agent plan. Without it you still get texts with links, and a reply gets a short message pointing you to the right link.
-
-## From Dec 1: Reports and the Captain plan
-
-Your own post-match report and the scrimmage reports stay free. Your team's post-match report comes with the Agent plan. 
-
-Captains can take the **Captain** plan for the team: the Lineup report before each match, the Weekly report, every post-match report, the lineup tool, unlimited schedule imports, and unlimited What-ifs and Player Search on Headcount Buddy Intel — $24.99/month per team, $12.49 for the first 3 months in 2026, paid by the captain. It includes the Agent plan for the team's captains and co-captains, and no coordination fees on the team's own events. The captain can share the reports with anyone. Captains of more than one team can take **Captain for unlimited teams** instead: every team they captain or co-captain, new ones included. With Captain for one team, you tell us the team after you pay, this season's or next.
-
-## Scout: unlimited What-ifs and Player Search
-
-Not a captain? **Scout** gives you unlimited What-ifs and Player Search on Headcount Buddy Intel, for you alone — $19.99/month, $9.99 for the first 3 months in 2026. Captain includes it.
+- **For a league team's match:** a fee per sub found, paid by whoever asked.
+- **For an open group's event:** free.
+- **The sub** pays the usual coordination fee.
 
 ## Plans
+
+Join a plan in 2026 and your first 3 months are 50% off: the Founder price.
 
 <!-- an HTML table so a phone can show each plan as a card (UX pass 5, Dec 4:
      the founder column sat off screen at 375px); the labels come from data-label -->
 <table class="plans">
 <thead><tr><th>Plan</th><th>Price</th><th>Founder*</th></tr></thead>
 <tbody>
-<tr><td data-label="Plan"><b>Web access</b>: managing events, RSVPing, event page, up to 3 schedule imports per quarter</td><td data-label="Price">Free</td><td data-label="Founder*">Free</td></tr>
-<tr><td data-label="Plan"><b>Coordination fee</b>: attending events</td><td data-label="Price">$1 per event</td><td data-label="Founder*">$1</td></tr>
+<tr><td data-label="Plan"><b>Web access</b>: managing events, RSVPing, event pages</td><td data-label="Price">Free</td><td data-label="Founder*">Free</td></tr>
+<tr><td data-label="Plan"><b>Coordination fee</b>: joining an event outside your league team</td><td data-label="Price">$1 per event</td><td data-label="Founder*">$1</td></tr>
 <tr><td data-label="Plan"><b>Event Unlimited</b>: no per-event fees at all</td><td data-label="Price">$2.49/month</td><td data-label="Founder*">$1.24/month</td></tr>
 <tr><td data-label="Plan"><b>Agent</b>: reply by text in your own words, ask questions, your team's post-match report</td><td data-label="Price">$2.99/month</td><td data-label="Founder*">$1.49/month</td></tr>
 <tr><td data-label="Plan"><b>Agent + Event Unlimited</b></td><td data-label="Price">$5.48/month</td><td data-label="Founder*">$2.73/month</td></tr>
 <tr><td data-label="Plan"><b>Scout</b>: unlimited What-ifs and Player Search, for you</td><td data-label="Price">$19.99/month</td><td data-label="Founder*">$9.99/month</td></tr>
-<tr><td data-label="Plan"><b>Captain</b>: team reports, the lineup tool and unlimited schedule imports for the team, unlimited What-ifs and Player Search, Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
+<tr><td data-label="Plan"><b>Captain</b>: team reports and the lineup tool for the team, unlimited What-ifs and Player Search, Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
 <tr><td data-label="Plan"><b>Captain, unlimited teams</b>: the Captain plan for every team you captain or co-captain, new ones included</td><td data-label="Price">$49.98/month</td><td data-label="Founder*">$24.98/month</td></tr>
-<tr><td data-label="Plan"><b>Finding a sub</b>: USTA captains filling a court, paid by whoever asked</td><td data-label="Price">$3 per sub found</td><td data-label="Founder*">$3</td></tr>
+<tr><td data-label="Plan"><b>Finding a sub</b>: league captains filling a court, paid by whoever asked</td><td data-label="Price">$3 per sub found</td><td data-label="Founder*">$3</td></tr>
 </tbody>
 </table>
 
@@ -74,11 +70,41 @@ Not a captain? **Scout** gives you unlimited What-ifs and Player Search on Headc
 
 Prices include sales tax. Headcount Buddy currently serves the Pacific Northwest, USA.
 
+## What each plan includes
+
+### Event Unlimited
+
+- No coordination fee on any event you join.
+
+### Agent
+
+- Reply by text in your own words and get answers right away.
+- Your team's post-match report.
+- Without it you still get texts with links, and a reply gets a short message pointing you to the right link.
+
+### Captain
+
+- For a captain, for one team. The captain pays.
+- The Lineup report before each match, the Weekly report and every post-match report. The captain can share them with anyone.
+- The lineup tool.
+- Unlimited What-ifs and Player Search on Headcount Buddy Intel.
+- The Agent plan for the team's captains and co-captains.
+- No coordination fees for the team's members on the team's own events.
+- You tell us the team after you pay: this season's or next.
+- **Captain, unlimited teams:** all of the above for every team you captain or co-captain, new ones included.
+
+### Scout
+
+- Unlimited What-ifs and Player Search on Headcount Buddy Intel, for you alone.
+- For anyone who is not a captain. Captain includes it.
+
 ## How to pay
 
-At the end of each month we text you a statement: the month's coordination fees plus your plan for the coming month, with a Venmo link to **@hcbuddy** (the note is filled in for you — keep it, it is how we match your payment). Pay within 5 days. The statement keeps what you have; its page also offers the other choices — the free plan, Event Unlimited, or both plans — each as its own amount. The amount you pay is the plan you chose. Captains also find the Captain plan for their team among those choices. The first statement comes **Nov 30**: coordination fees since Nov 16 plus the Agent plan for December at the founder price, since everyone has had the assistant until then; pay the fees alone to switch to the free plan.
-
-To start a plan on Dec 1, Venmo **@hcbuddy** the first month with your phone number in the note, any time before then; we confirm by text within a day, and from then on your next month appears on your statement.
+- **To start Agent:** pick it at [headcountbuddy.app/agent](https://headcountbuddy.app/agent).
+- **To start Captain or Scout:** pick it at [headcountbuddy.app/captain](https://headcountbuddy.app/captain).
+- **Either way** you get a statement for this month, with a Venmo link to **@hcbuddy**. The note is filled in for you. Keep it: it is how we match your payment.
+- **Each month after:** at the end of the month we text you a statement with the month's coordination fees plus your plan for the coming month. Pay within 5 days.
+- **To change your plan:** the statement keeps what you have, and its page offers the other choices, Event Unlimited among them, each as its own amount. The amount you pay is the plan you chose.
 
 ## Questions
 
@@ -86,10 +112,20 @@ To start a plan on Dec 1, Venmo **@hcbuddy** the first month with your phone num
 
 **Do I lose my RSVPs or history?** No.
 
-**Why charge?** Texting and the AI assistant are most of what it costs to run Headcount Buddy. The web costs almost nothing, so it stays free.
+**Why charge?** Texting and the AI assistant are most of what it costs to run Headcount Buddy. The web costs almost nothing, so it is free.
 
-**On a USTA team?** Your team's events stay free for the team's members this season (a sub coming in from outside pays the $1), and the texting assistant becomes a paid plan on Dec 1, when your season is mostly done. If the team would like to chip in for the season, any amount to @hcbuddy with the team name in the note is welcome — optional, always.
+**On a league team?** Your team's events are free for the team's members; a sub coming in from outside pays the coordination fee. The texting assistant is the Agent plan. If the team would like to chip in for the season, any amount to @hcbuddy with the team name in the note is welcome — optional, always.
 
 **How do I stop all texts?** Reply STOP.
 
 Questions, comments or suggestions: [help@headcountbuddy.com](mailto:help@headcountbuddy.com)
+
+## What changed in November 2026?
+
+Until then the team behind Headcount Buddy had covered every cost of running it: the servers, the text messages and the AI. To keep the service going and keep adding to it, we need to cover at least our basic costs.
+
+- **The web stayed free.**
+- **Nov 16, 2026:** the coordination fee began, for open-group events and for subbing into a team.
+- **Nov 30, 2026:** the first statements went out.
+- **Dec 1, 2026:** texting the assistant became the Agent plan, and the team reports became part of the Captain plan.
+- You still get texts with the links you need.
