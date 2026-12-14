@@ -61,7 +61,7 @@ Finding a sub:
 <tr><td data-label="Plan"><b>AI Agent</b>: reply by text in your own words, ask questions, your team's post-match report</td><td data-label="Price">$2.99/month</td><td data-label="Founder*">$1.49/month</td></tr>
 <tr><td data-label="Plan"><b>AI Agent + Event Unlimited</b></td><td data-label="Price">$5.48/month</td><td data-label="Founder*">$2.73/month</td></tr>
 <tr><td data-label="Plan"><b>Scout</b>: unlimited What-ifs and Player Search, for you</td><td data-label="Price">$19.99/month</td><td data-label="Founder*">$9.99/month</td></tr>
-<tr><td data-label="Plan"><b>Captain</b>: team reports and the lineup tool for the team, unlimited What-ifs and Player Search, AI Agent for the captains, no coordination fees for the team's members</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
+<tr><td data-label="Plan"><b>Captain, one team</b>: team reports, lineup tool, unlimited Headcount Buddy Intel, AI Agent for the captains, no coordination fees</td><td data-label="Price">$24.99/month</td><td data-label="Founder*">$12.49/month</td></tr>
 <tr><td data-label="Plan"><b>Captain, unlimited teams</b>: the Captain plan for every team you captain or co-captain</td><td data-label="Price">$49.98/month</td><td data-label="Founder*">$24.98/month</td></tr>
 <tr><td data-label="Plan"><b>Finding a sub</b>: league captains filling a court, paid by whoever asked</td><td data-label="Price">$3 per sub found</td><td data-label="Founder*">$3</td></tr>
 </tbody>
