@@ -28,7 +28,7 @@ You can join using **[Headcount Buddy on the web](https://headcountbuddy.app/){:
 
 New to Headcount Buddy? Start with the [welcome page](welcome), then the [usage guide](h/index) — it walks through everything it can do, from RSVPs and headcount to finding subs, sharing payment info, and the START/STOP/INFO keywords.
 
-**What it costs:** the web stays free; from Nov 16, 2026 a yes to an open-group event carries a $1 coordination fee, and from Dec 1, 2026 the texting assistant is a paid plan. Details on the [plans page](plans).
+**What it costs:** the web is free. A yes to an open-group event carries a $1 coordination fee, and the texting assistant is a paid plan. Details on the [plans page](plans).
 
 ---
 
@@ -54,7 +54,7 @@ In active development. We're running a small private pilot with tennis scrimmage
 
 For support or general inquiries: **[help@headcountbuddy.com](mailto:help@headcountbuddy.com)**.
 
-- [Plans and what's changing](plans)
+- [Plans](plans)
 - [Service info / INFO destination](info)
 - [Example message flows](flows)
 - [Privacy policy](legal/privacy)

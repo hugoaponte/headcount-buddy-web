@@ -43,9 +43,9 @@ Once you text START, Headcount Buddy texts you about your group's games: when a 
 
 We never text you unless you text START first, and each person opts in from their own phone. Message frequency varies. Message and data rates may apply. Reply HELP for help, STOP to opt out.
 
-## What's changing in November 2026
+## What it costs
 
-Headcount Buddy is moving to a simple paid model to cover our basic costs. Everything on the web stays free. From Nov 16, 2026, saying yes to an open-group event carries a coordination fee, and from Dec 1, 2026, the texting assistant becomes a paid plan. What stays free, the plans and founder pricing are on the [plans page](/plans).
+Everything on the web is free. Saying yes to an open-group event carries a $1 coordination fee, and the texting assistant is a paid plan. What stays free, the plans and founder pricing are on the [plans page](/plans).
 
 ## Not ready for texts?
 
