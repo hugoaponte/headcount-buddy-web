@@ -44,7 +44,7 @@ The assistant recognized that the event was coming up soon and didn't let the no
 Compare that to a non-urgent change:
 
 > **Organizer** (texting at 11pm): move Saturday's scrimmage to 3pm instead of 2pm
-> **Headcount Buddy**: Got it — I'll let the group know about the updated time. I'll send the notices out in the morning.
+> **Headcount Buddy**: Got it — Saturday's scrimmage is now at 3pm.
 
 > **Players** (receive the next morning): Quick update — Saturday's scrimmage has moved to 3pm. Does that still work for you? Reply YES or NO.
 
@@ -54,11 +54,11 @@ Same assistant, same job, but no one's phone buzzed at 11pm for a change that di
 
 ## No back-to-back messages
 
-Headcount Buddy doesn't send a rapid string of texts. When several similar notifications would go out around the same time, they're combined into a single message rather than sent one after another.
+Headcount Buddy doesn't send a rapid string of texts. When several RSVP-related notifications would go out around the same time, they're combined into a single message rather than sent one after another.
 
 This grouping applies within about a two-hour window for notices that your RSVP was recorded, and up to four hours for scheduled RSVP reminders. Messages settle before they're sent, without making you wait all day.
 
-A hold like this never eats into the final day before an event. If a held message would land closer than 24 hours to the event, it goes out at the 24-hour mark instead.
+A hold like this never eats into the final day before an event. A held message goes out no later than 24 hours before the event starts, or right away if the event is already within 24 hours.
 
 ---
 

@@ -1,4 +1,4 @@
-# Replying to RSVPs — Your Guide to Texting In
+# Replying to RSVPs: Your Guide to Texting In
 
 Headcount Buddy handles your RSVP entirely over text. No app to download, no link to click, no account to create. Just reply to the message you get, and you're done.
 
@@ -30,22 +30,22 @@ If you have a condition on your answer, just say so. Headcount Buddy will note i
 >
 > **Headcount Buddy:** Perfect, I've got you as a yes — noted that you might be a little late.
 
-> **You:** I can only make it if the earlier time slot works
+> **You:** I can only do the early slot
 >
-> **Headcount Buddy:** Understood — I've got you as a yes for the early slot. I'll pass that along.
+> **Headcount Buddy:** Understood — I've got you as a yes and noted that you can only do the early slot.
 
-Your note travels with your RSVP, so your organizer sees it.
+Your note is recorded with your RSVP, so your reason doesn't get lost.
 
 ---
 
 ## "Maybe" and soft answers
 
-Not sure yet? Say so honestly — it helps your organizer plan.
+Not sure yet? Say so honestly. It helps your organizer plan.
 
 | What you say | How it's counted |
 |---|---|
-| "Maybe" / "not sure yet" / "probably" / "I'll try" | Maybe — organizer knows you might show, but you're not counted yet |
-| "Probably can't" / "don't count on me" | Leaning no — organizer won't count on you |
+| "Maybe" / "not sure yet" / "probably" / "I'll try" | Maybe — you're not counted yet |
+| "Probably can't" / "don't count on me" | Leaning no |
 | "Only if you need me" / "I can fill in" | Available as a backup — counted, but first to be released |
 
 You can always change your answer later (see below).
@@ -54,13 +54,13 @@ You can always change your answer later (see below).
 
 ## Answering for several events at once
 
-You can cover multiple events in a single text — just name each day the way you'd say it naturally:
+You can cover multiple events in a single text. Just name each day the way you'd say it naturally:
 
 > **You:** Yes for Friday, in if needed for Sunday 11am, no for the 28th
 >
 > **Headcount Buddy:** Got it — yes for Friday, down as a backup for Sunday at 11 am, and no for the 28th. All three are recorded.
 
-Each event is listed back to you with the answer recorded, so nothing gets lost between them.
+Each event is listed back to you by its day with the answer recorded, so nothing gets lost between them.
 
 ---
 
@@ -74,7 +74,7 @@ If you're bringing someone who isn't on the team — a friend, a sibling, a neig
 
 A few things to know about guests:
 
-- They're always shown separately from your teammates in the headcount — "6 players + 2 guests," never lumped in as if they're on the roster.
+- They're always shown separately from your teammates in the headcount ("6 players + 2 guests"), never lumped in as if they're on the roster.
 - You can bring guests even if *you* aren't attending: "I can't make it, but 3 people from my side will join" works fine.
 - On a mixed-gender team, Headcount Buddy may ask whether your guest plays on the men's or women's side, so the count stays accurate:
 
@@ -96,21 +96,21 @@ Just text again. There's no form to fill out.
 >
 > **Headcount Buddy:** Got it — I've updated you to a no for Thursday. Hope work settles down!
 
-You can change your RSVP as many times as you need to — right up until close to game time (see below).
+You can change your RSVP as many times as you need to, right up until close to game time (see below).
 
 ## When the event is close: the RSVP window
 
-Close to game time, the headcount is being settled, so a change that would leave the event short isn't recorded by text: you're pointed to your organizer, and the organizer gets a note that you asked. A late yes to an event that's already full is told it's full, and the organizer gets a note that you're available if a spot opens. A yes to an event that's still short is taken right up to the start.
+Close to game time, the headcount is being settled, so a change that would leave the event short isn't recorded by text. You're pointed to your organizer, and the organizer gets a note that you asked. A late yes to an event that's already full is told it's full, and the organizer gets a note that you're available if a spot opens. A yes to an event that's still short is taken right up to the start.
 
 ---
 
 ## When your availability does the work for you
 
-If you've ever told Headcount Buddy you're away for a stretch — "I'm traveling the week of the 14th" — it remembers. When an event lands in that window, it will automatically mark you as out and send you a quick notice so you're never caught off guard:
+If you've told Headcount Buddy you're away for a stretch ("I'm traveling the week of the 14th"), it remembers. When an event lands in that window, it will automatically mark you as out and send you a quick notice so you're never caught off guard:
 
 > **Headcount Buddy:** Hey — you mentioned you're away this week, so I've marked you as out for Saturday's match. Just reply to change it if your plans shifted.
 
-One word reply and you're back in.
+One word and you're back in.
 
 Flip side: if you told Headcount Buddy you're free on a particular day and an event lands then, it may reach out to offer to put you down as a yes. You're never marked as attending without saying yes yourself.
 
@@ -118,7 +118,7 @@ Flip side: if you told Headcount Buddy you're free on a particular day and an ev
 
 ## Sub spots from other teams
 
-Sometimes an organizer on a different team might offer you a one-off spot when they're short a player. That message will look a little different — it'll explain the team and event — but you reply exactly the same way:
+Sometimes an organizer on a different team might offer you a one-off spot when they're short a player. That message will look a little different, since it explains the team and event, but you reply exactly the same way:
 
 > **Headcount Buddy:** Hey — the Riverside Rovers are short a player for their match Sunday at 10 am. Interested in filling in?
 >

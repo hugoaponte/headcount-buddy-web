@@ -125,22 +125,12 @@ Need to get a word to the organizer, or pass along a note to a teammate? Just as
 >
 > **Headcount Buddy:** Sent!
 
-**Reaching a small group by name:**
-
-> **You:** Can you message Alice, Dongmin, and Kris that we need them at 8am?
->
-> **Headcount Buddy:** I'd send this to Alice, Dongmin, and Kris: "We need you at 8am." Want me to go ahead?
->
-> **You:** Yes.
->
-> **Headcount Buddy:** Sent!
-
 A few things to keep in mind:
 - Messages are delivered in your own words, attributed to you.
-- You can leave specific people out of a team or event send. Just say who to skip.
+- You can leave specific people out of a team or event send. Just say who to skip. You can also add someone by name ("and Steve too").
 - This is for passing along a note. RSVPs, reminders, and headcount requests have their own dedicated features.
 - Phone numbers can't be passed through messages.
-- If a message is held until morning due to quiet hours, Headcount Buddy will tell you when it will go out.
+- If a message is held because of quiet hours, Headcount Buddy will tell you when it will reach them.
 
 ---
 

@@ -74,7 +74,7 @@ If you ran a pickup scrimmage with nothing planned, just describe what happened,
 
 > **Hugo:** "Christie and Aman beat Hugo and Judit 6-2 6-2, then Hugo and Christie won 4-0"
 >
-> **Assistant:** "Court 1 (best of 3): Christie/Aman d. Hugo/Judit 6-2 6-2 · Court 1, round 2 (8 games): Hugo/Christie won 4-0. Anything to correct?"
+> **Assistant:** "Court 1 (best of 3): Christie/Aman d. Hugo/Judit 6-2 6-2 · Court 1, round 2 (8 games): Hugo/Christie d. Aman/Judit 4-0. Anything to correct?"
 
 A second result on the same court is kept as the next round.
 
@@ -84,11 +84,11 @@ A second result on the same court is kept as the next round.
 
 **Which event?** The assistant figures it out from context, so you don't need to name the event. If two scrimmages could fit, it will ask once which one you mean.
 
-**Who won?** When you name both sides, the names you give decide it. When you just say "we won," it uses your own court as the reference. If you're reporting a court you weren't on and don't say who won, it will ask you once.
+**Who won?** When you name both sides, the names you give decide it. When you just say "we won," it uses your own court as the reference. If only four people were counted that night, naming the winners is enough, and the other two are filled in as the losers. If you're reporting a court you weren't on and don't say who won, it will ask you once.
 
 **The format?** The assistant reads the format from the numbers: one set, best of three, an 8-game set, a 10-point breaker. If a court was planned with a specific format, that stays as long as the numbers fit it.
 
-**Scoring a second round on the same court?** If the same court is reported again with different players or another round, the assistant keeps it as the next round on that court rather than overwriting the first result.
+**A second round on the same court?** A second result on the same court is kept as the next round on that court.
 
 ---
 

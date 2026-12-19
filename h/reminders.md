@@ -77,14 +77,12 @@ This still reaches players who've turned off the automated weekly check-in. The 
 
 ### Reminders for outstanding availability questions
 
-If you've already sent out an availability ask and some players still haven't answered, you can ask the assistant to nudge them:
+For a match against another team, if you've already sent out an availability ask and some players still haven't answered, you can ask the assistant to nudge them:
 
-> *You:* "Remind the people who haven't sent their availability."
+> *You:* "Remind the people who haven't sent their availability for the match."
 > *Headcount Buddy:* "Re-sent the availability question to 4 players who haven't answered yet."
 
-The assistant re-sends each person the exact question they still owe, not a generic reminder, and skips anyone who's already responded.
-
-For matches against another team, you can similarly send an on-demand reminder that re-asks each non-responder for the answer they still owe.
+The assistant re-sends each non-responder the exact question they still owe, not a generic reminder, and skips anyone who's already responded or was reminded in the last few hours.
 
 ---
 
@@ -137,7 +135,7 @@ This check-in is separate from all the player nudges and only happens when the e
 |---|---|
 | Remind everyone / the maybes / one player by name | "Remind everyone for Saturday" / "Nudge the maybes" / "Remind Marcus" |
 | Send an availability ask on your behalf | "Ask everyone when they're free this week" |
-| Nudge players with outstanding availability questions | "Remind the people who haven't answered yet" |
+| Nudge match players with outstanding availability questions | "Remind the people who haven't sent their availability for the match" |
 | Get the live headcount | "How many are in for Thursday?" |
 
 ---
