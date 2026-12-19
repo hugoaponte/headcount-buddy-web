@@ -120,7 +120,7 @@ Each of those players then receives a message like:
 
 **Subs are included too:** If a player subbed in from another team, they'll be included in the relay just like anyone else who was in.
 
-**Adding someone at confirmation time:** If you want to add a player to the list when you're confirming, including someone from another team you organize or someone who wasn't on this event's roster, just say so (e.g. "add Steve too") and the assistant will include them.
+**Adding someone at confirmation time:** If you want to add a player to the list when you're confirming, including someone from another team you organize, just say so (e.g. "add Steve too") and the assistant will include them.
 
 **You always see the message before it goes out.** Even if you've already asked the assistant to send the payment info (e.g. "send the payment info"), it first shows you the exact text and who would get it. Your next message is the go-ahead: "good to go," or a change like "just Sara and Victor." Then it sends.
 
