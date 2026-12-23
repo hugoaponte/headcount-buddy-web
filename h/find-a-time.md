@@ -49,6 +49,8 @@ One reply covers all your teams. If you've told the assistant your usual pattern
 
 **The check-in never nudges.** If you don't reply, you're simply marked unknown for the week. You can always text your availability on your own, any time.
 
+You can also change when and how often the check-in comes. For example, ask for a different day of the week, or for it to come every other week.
+
 To turn off the automated check-in:
 
 > **You:** Stop the weekly check-in
@@ -134,7 +136,7 @@ The organizer sees this as "out per their times," never as a decline.
 
 ## Your weekly availability report (organizers)
 
-Each week you'll get a short digest for the coming week:
+Through the week, you'll get a short digest for the coming week:
 
 > **Assistant:** This week for the Riverside Crew — Saturday morning: 5 ready (Ana, Steve, Ravi, Jo, Pat). Tuesday evening: 4. Marcus and Kim haven't given times yet.
 
@@ -149,6 +151,8 @@ Finding a time for a match keeps its own invite, negotiate, and confirm flow, de
 **If they're not on Headcount Buddy:** the assistant asks your team when they can play, figures out when you can field a full side, and gives you a summary to relay to the other captain yourself. You tell the assistant what time they agreed to, and it schedules the match.
 
 **If they are on Headcount Buddy:** the assistant handles both sides. It invites the other captain, and their players are only asked once that captain accepts. Each team's availability is collected privately, and the assistant finds times that work for both rosters. Either captain can propose a time from the shared options, and the other confirms it. Only one proposal is out at a time. The match then goes on both teams' schedules, and players who were free at the confirmed time get an "are you in?" ask. Nobody is confirmed until they reply.
+
+If the other captain passes on the invite or on a proposed time, you're told. A captain can also pass on a proposed time so a different one can be suggested. If the two teams have no time in common, both captains are told so they can widen the timeframe.
 
 ---
 

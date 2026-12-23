@@ -1,6 +1,6 @@
 # Finding Subs When You're Short
 
-When your event is short and you've run out of people to ask on your own roster, Headcount Buddy can search across the other teams you and your co-captains lead to find a substitute, all over text, without you composing a single outreach message yourself.
+When your event is short and you've run out of people to ask on your own roster, Headcount Buddy can search across the other teams where you, or a captain or co-captain of your group, hold a captain or co-captain role. It finds a substitute all over text, without you composing a single outreach message yourself.
 
 This page explains how that search works: how you kick it off, how the assistant moves through your teams one at a time, what the status updates mean, and how everyone gets a clean close-out when the search is done.
 
@@ -90,6 +90,10 @@ The actual event details are not included yet. Maria's choices:
 > **Headcount Buddy → Maria:** Hey, there's an opening for Saturday's practice on May 23 at 2:00 PM at Riverside Tennis Club (Saturday Tennis Scrimmage, Hugo's group). Want to join? Reply with a yes or no and I'll let the captain know.
 
 For anyone who has already opted in, step 1 is skipped and they go straight to the event ask.
+
+### People who don't get texts
+
+Some people haven't agreed to receive texts. They aren't texted, but they aren't left out either. The preference question shows up on their schedule page, and if they've opted in to sub offers, the event ask appears there too. The search waits on them just as it would on a text: they count as waiting on their reply until they answer or the window runs out.
 
 ---
 

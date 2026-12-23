@@ -23,7 +23,7 @@ Gather these four things and you're ready:
 
 **You:** Yes, go ahead.
 
-**Assistant:** You're all set as captain of **Sunday Hitters** (men's, 3.5–4.0, USTA). Next, just tell me who's on the roster, like *"add Maria 305-555-0192"* (add yourself too if you play). Once folks are on, you can name a co-captain.
+**Assistant:** You're all set as captain of **Sunday Hitters** (men's, 3.5–4.0, USTA). Next, just tell me who's on the roster, like *"add Maria 305-555-0192"*. Add yourself too if you play. Once folks are on, you can name a co-captain.
 
 ---
 
@@ -61,7 +61,7 @@ A name is optional. If you leave it out, the assistant adds the player right awa
 **One important note:** adding a player does not automatically send them a message. If the player is new to Headcount Buddy, they'll need to text the assistant's number themselves before the assistant can reach out to them, and the assistant will let you know when this is the case. If they're already a Headcount Buddy user (for example, they're on another one of your teams), they're reachable right away and will get a short welcome automatically.
 
 **2. Name a co-captain (optional)**
-Once someone is on the roster, you can give them co-captain access. A co-captain has full authority over the team. They can manage any event, edit the roster, change team payment, run outreach, and more. The assistant will explain this and ask you to confirm before making anyone a co-captain.
+Once someone is on the roster, you can give them co-captain access. A co-captain has full authority over the team. They can do everything you can: manage any event, edit the roster, change team payment, and run outreach. The assistant will explain this and ask you to confirm before making anyone a co-captain.
 
 > *"Make Maria co-captain."*
 

@@ -151,4 +151,4 @@ Need a co-captain or trusted teammate to run a specific event? You can hand it o
 
 ## Questions?
 
-Email **help@headcountbuddy.com**, or just text your Headcount Buddy number and ask.
+Email **help@headcountbuddy.com**.

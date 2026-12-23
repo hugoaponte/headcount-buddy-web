@@ -73,7 +73,7 @@ If you don't set a tier, the assistant will treat the player as lowest priority 
 
 ## Collecting names and other details — without chasing them yourself
 
-Once a player is in touch with the assistant, it can ask them directly for details it needs. For example, if your team plays in a mixed format, the assistant will ask each player whether they play as M or F before recording their RSVP, so you don't have to field those questions yourself. If a player is still listed by phone number, the assistant can also ask how they'd like their name to appear on the list.
+Once a player is in touch with the assistant, it can ask them directly for details it needs. For example, if your team plays in a mixed format and the assistant doesn't yet know a player's gender, it will ask whether they play as M or F before recording their RSVP, so you don't have to field those questions yourself. If a player is still listed by phone number, the assistant can also ask, after saving their RSVP, how they'd like their name to appear on the list.
 
 Players can also update their own names at any time just by texting the assistant:
 

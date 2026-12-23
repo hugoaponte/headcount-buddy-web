@@ -40,7 +40,7 @@ This is the report that answers: *which pairs should we field, and on which cour
 
 No one has to request anything. A text arrives once each report is ready, with the link. The Lineup Report lands about a week ahead of the match. The court report and the debrief arrive after the match's results are recorded, in the daytime.
 
-Each report comes as one text with one link. If a link goes unopened, a short follow-up is sent at most once.
+Each report comes as its own text with its link. If a link goes unopened, a short follow-up is sent at most once.
 
 Some reports also come with an interactive version alongside the summary, where you can try a different partner or lineup and see how the odds would have changed.
 
@@ -120,7 +120,7 @@ Once the scrimmage has its confirmed players, this report shows every way those 
 Once the scores are in, two kinds of report arrive by text:
 
 - **Scrimmage Debrief:** every court as reported, graded against the odds the model gave it, the tally, and the surprises.
-- **Your scrimmage report:** your courts from the night, each graded against the odds, your record, and who you played with.
+- **Your scrimmage report:** your courts from the night, each graded against the odds along with what it would have done to your rating as a league match, and what the table doesn't say.
 
 Every player who played gets one text with both links. A formal team's captains get the debrief alone.
 
