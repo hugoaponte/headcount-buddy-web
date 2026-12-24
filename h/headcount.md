@@ -1,6 +1,6 @@
 # Headcount: Is It On?
 
-Headcount Buddy keeps a live count for every event. When things tip too high or too low, it lets you know and offers to handle the awkward part so you don't have to.
+Headcount Buddy keeps a live count for every event that has a headcount target. When things tip too high or too low, it lets you know and offers to handle the awkward part so you don't have to.
 
 ---
 
@@ -21,7 +21,7 @@ That's the core idea. The sections below cover both directions: too many and too
 
 ## When more players say yes than there are spots
 
-When you have too many for the spots, meaning confirmed RSVPs go over your event's target, you get a heads-up that you're over, with a clear next step. If you change the number of courts while you're chatting with Headcount Buddy, say from two to one, it checks the count against the new target and tells you in the same reply if you're now over.
+When you have too many for the spots, meaning more confirmed yeses than the event has spots for (say 5 for 4), you get a heads-up that you're over, with a clear next step. If you change the number of courts while you're chatting with Headcount Buddy, say from two to one, it checks the count against the new target and tells you in the same reply if you're now over.
 
 **If someone flagged themselves as flexible** (they said something like "I can skip if you need the spot"), Headcount Buddy names them and offers to reach out:
 
@@ -49,7 +49,7 @@ You can reply "ask Sara" and it takes it from there.
 
 ## When too few players say yes
 
-If confirmed RSVPs fall short of your target, you're short. Maybe someone dropped out, or a scheduled check caught it. Either way, you hear about it with enough time to do something.
+If fewer players have confirmed than the event needs to go ahead (say 3 yeses when you need 4), you're short. Maybe someone dropped out, or a scheduled check caught it. Either way, you hear about it with enough time to do something.
 
 **When you'll hear about a shortfall:** the first alert can come once the event is within 36 hours of the start. If it's still short, you get a re-check at 24 hours and again at 16 hours out. The near-start check-in about 12 hours out comes last (see below). For the full alert schedule, see the Reminders page.
 
@@ -89,7 +89,7 @@ One message covers your headcount versus target, the RSVP breakdown, and any sub
 
 ## Close to start and still short: you decide
 
-If an event is still short on players close to when it starts, about 12 hours out, Headcount Buddy checks in rather than acting on its own. It lays out the situation and gives you a clear choice: try to find subs if there's still time, or call it off.
+If an event is still short on players close to when it starts, about 12 hours out, Headcount Buddy checks in rather than acting on its own. It lays out the situation and gives you a clear choice: try to find subs if there's still time (where subs can be sought for that event), or call it off.
 
 > **Headcount Buddy → You**
 > "Saturday's practice is about 12 hours out and you're still 1 short (3 of 4 confirmed). Want me to try to find someone to fill the spot, or would you rather call it off? Just let me know."
