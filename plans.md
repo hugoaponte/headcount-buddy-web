@@ -13,7 +13,7 @@ amount the text states.
 - **The web is free.**
 - **Coordination fee:** $1 to join an event outside your league team.
 - **Monthly plans** add the AI Agent, team reports and scouting tools.
-- **Founder discount:** join a plan in 2026, 50% off your first 3 months.
+- **Founder discount:** join a plan by January 31, 2027, 50% off your first 3 months.
 
 ## What is free?
 
@@ -45,7 +45,7 @@ Finding a sub:
 
 ## Plans
 
-**Founder discount:** join a plan in 2026 and your first 3 months are 50% off. That is the Founder price below.
+**Founder discount:** join a plan by January 31, 2027 and your first 3 months are 50% off. That is the Founder price below.
 
 {% comment %}
 an HTML table so a phone can show each plan as a card (UX pass 5, Dec 4:
@@ -66,7 +66,7 @@ an HTML table so a phone can show each plan as a card (UX pass 5, Dec 4:
 </tbody>
 </table>
 
-\* Founder price: the Founder discount, for your first 3 months when you join a plan in 2026.
+\* Founder price: the Founder discount, for your first 3 months when you join a plan by January 31, 2027.
 
 Prices include sales tax. Headcount Buddy currently serves the Pacific Northwest, USA.
 
