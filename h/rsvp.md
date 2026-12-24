@@ -1,6 +1,6 @@
 # Replying to RSVPs: Your Guide to Texting In
 
-Headcount Buddy handles your RSVP entirely over text. No app to download, no link to click, no account to create. Just reply to the message you get, and you're done.
+Headcount Buddy handles your RSVP entirely over text. No app to download, no account to create. Just reply to the message you get, and you're done.
 
 ---
 

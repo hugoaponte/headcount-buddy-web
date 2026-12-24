@@ -6,7 +6,7 @@ You don't have to pick a day and hope for the best. Headcount Buddy reads everyo
 
 ## How availability works
 
-Each person has their own availability calendar. Whatever you tell the assistant ("I'm free Tuesday and Thursday evenings," "I'm out the weekend of Thanksgiving," "don't ask me until October") gets saved to your calendar and counts everywhere you play. If you're on two teams, you only have to say it once.
+Each person has their own availability calendar. Whatever you tell the assistant ("I'm free Tuesday and Thursday evenings," "I'm out the weekend of Thanksgiving," "don't ask me until October") gets saved and counts everywhere you play. If you're on two teams, you only have to say it once.
 
 Saved availability stays on your calendar until you change or remove it. There's nothing to open or close.
 
@@ -23,12 +23,12 @@ You can say it any time, in plain language:
 > **Assistant:** Done — just Thursday evening now.
 
 > **You:** I'm out the weekend of Thanksgiving
-> **Assistant:** Noted — I have you out Nov 28–30.
+> **Assistant:** Noted — I have you out Nov 26–29.
 
 You can also check what the assistant has on file for you:
 
 > **You:** What do you have me down for?
-> **Assistant:** Coming up: free Thu evening, out Nov 28–30. Anything to add or change?
+> **Assistant:** Coming up: free Thu evening, out Nov 26–29. Anything to add or change?
 
 Your personal availability page works the same way, and check-in messages can include a link to it. Tapping a cell there counts exactly the same as texting it.
 
@@ -48,6 +48,8 @@ One reply covers all your teams. If you've told the assistant your usual pattern
 > **Assistant:** Got it — just Tuesday evening this week.
 
 **The check-in never nudges.** If you don't reply, you're simply marked unknown for the week. You can always text your availability on your own, any time.
+
+You can also change when and how often the check-in comes. For example, ask for a different day of the week, or for it to come every other week.
 
 To turn off the automated check-in:
 
@@ -134,21 +136,11 @@ The organizer sees this as "out per their times," never as a decline.
 
 ## Your weekly availability report (organizers)
 
-Each week you'll get a short digest for the coming week:
+Twice a week, you'll get a short digest for the coming week:
 
 > **Assistant:** This week for the Riverside Crew — Saturday morning: 5 ready (Ana, Steve, Ravi, Jo, Pat). Tuesday evening: 4. Marcus and Kim haven't given times yet.
 
 This is computed live from your roster's calendars each time it goes out. If the roster hasn't said much and there's nothing useful to report, you won't get a message.
-
----
-
-## Matches against another team
-
-Finding a time for a match keeps its own invite, negotiate, and confirm flow, depending on whether the other team is also on Headcount Buddy.
-
-**If they're not on Headcount Buddy:** the assistant asks your team when they can play, figures out when you can field a full side, and gives you a summary to relay to the other captain yourself. You tell the assistant what time they agreed to, and it schedules the match.
-
-**If they are on Headcount Buddy:** the assistant handles both sides. It invites the other captain, and their players are only asked once that captain accepts. Each team's availability is collected privately, and the assistant finds times that work for both rosters. Either captain can propose a time from the shared options, and the other confirms it. Only one proposal is out at a time. The match then goes on both teams' schedules, and players who were free at the confirmed time get an "are you in?" ask. Nobody is confirmed until they reply.
 
 ---
 

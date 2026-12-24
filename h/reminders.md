@@ -45,7 +45,7 @@ You can always ask the assistant to send a reminder on demand, to everyone, to a
 > *Headcount Buddy:* "Sent Marcus a reminder for Saturday."
 
 > *You:* "Remind everyone for Thursday's practice."
-> *Headcount Buddy:* "Queued reminders for 7 players. Skipped Dana — she was just reminded a few hours ago. Want me to send her one anyway?"
+> *Headcount Buddy:* "Queued reminders for 7 players. Skipped Dana — she was reminded recently. Want me to send her one anyway?"
 
 If someone was already reminded recently, the assistant will tell you and offer to send anyway. Just say yes and it will.
 

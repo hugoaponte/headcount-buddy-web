@@ -1,6 +1,6 @@
 # Finding Subs When You're Short
 
-When your event is short and you've run out of people to ask on your own roster, Headcount Buddy can search across the other teams you and your co-captains lead to find a substitute, all over text, without you composing a single outreach message yourself.
+When your event is short and you've run out of people to ask on your own roster, Headcount Buddy can search across the other teams and groups you run, and the ones your team's other captains and co-captains run. It finds a substitute mostly by text, without you composing a single outreach message yourself.
 
 This page explains how that search works: how you kick it off, how the assistant moves through your teams one at a time, what the status updates mean, and how everyone gets a clean close-out when the search is done.
 
@@ -26,7 +26,7 @@ Either way, the assistant won't contact anyone until you've approved a plan.
 
 ## Seeing the plan before anyone is contacted
 
-When you ask for subs, the assistant looks at the other teams where you, or any captain or co-captain of your group, also hold a captain or co-captain role. That includes any group you keep specifically as a sub pool (like "My Subs"). It shows you who can be asked on each team before doing anything.
+When you ask for subs, the assistant checks those other teams. That includes any group kept just for subs (like "My Subs"). It shows you who can be asked on each team before doing anything.
 
 **Example:**
 
@@ -91,6 +91,10 @@ The actual event details are not included yet. Maria's choices:
 
 For anyone who has already opted in, step 1 is skipped and they go straight to the event ask.
 
+### People who don't get texts
+
+Some people haven't agreed to receive texts. They aren't texted, but they aren't left out either. The preference question shows up on their schedule page, and if they've opted in to sub offers, the event ask appears there too. The search waits on them just as it would on a text: they count as waiting on their reply until they answer or the window runs out. Within each team, people the assistant can text are asked first, and people it can reach only on their schedule page are asked in the batches after them.
+
 ---
 
 ## What you see when you check in
@@ -110,9 +114,9 @@ The assistant gives you a per-team breakdown, by name:
 > • Declined: Liz
 > • Timed out (no reply): Sam
 >
-> **Old Slicers** (up next, moves there once the current batch wraps up)
+> **Old Slicers** (up next, once I've worked through My Subs)
 >
-> Still need 1 more. I'll reach out to Old Slicers automatically when My Subs finishes.
+> Still need 1 more. I'll reach out to Old Slicers automatically when My Subs is done.
 
 ### What "waiting" actually means: two different states
 
@@ -136,7 +140,7 @@ When the headcount is fully filled:
 
 > **Headcount Buddy → you:** Bob is in for Saturday. All set, 4 of 4 confirmed.
 
-The search stops automatically, and no one else is contacted.
+Once the headcount is filled, the search stops automatically, and no one else is contacted.
 
 ---
 
@@ -182,7 +186,7 @@ If a player is on one of the teams you've approved for the search, they can clai
 
 ## Setting up your sub teams
 
-The search draws from teams where you, or any captain or co-captain of your group, also hold a captain or co-captain role. If none of those teams exist yet, the assistant will tell you there's no one to ask and suggest creating a group, even an informal one, just for people you'd call on as subs.
+If there are no other teams or groups to draw from yet, the assistant will tell you there's no one to ask and suggest creating a group, even an informal one, just for people you'd call on as subs.
 
 Note that sub-finding works for regular practices and events, but not for matches. Players in a match need to be formally rostered on the team. If you're short for a match, the assistant will let you know and suggest working from your existing roster instead.
 

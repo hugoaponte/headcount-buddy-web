@@ -76,7 +76,7 @@ Setting the courts before a scrimmage, reporting the scores after it — by text
 
 ## 19. [Finding a time that works](find-a-time.md)
 
-How the assistant answers 'when can we play?' from everyone's availability — players just say when they're free, the assistant does the time math and books it. Also covers matches against another team.
+How the assistant answers 'when can we play?' from everyone's availability — players just say when they're free, the assistant does the time math and books it.
 
 ## 20. [Sharing the load: co-organizers and event owners](delegation.md)
 

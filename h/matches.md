@@ -10,7 +10,7 @@ That's a different kind of pressure, and Headcount Buddy is built for it.
 
 A match isn't just "get enough people." You're fielding several lines against another team, which means two things that don't apply to a practice:
 
-**You need a higher total headcount.** Covering several lines at once takes more players than a single-court practice session.
+**You need a higher total headcount.** Covering several lines at once typically takes more players than a practice or scrimmage.
 
 **On a mixed team, the gender split is a hard requirement, not a preference.** You can have ten people say yes and still not be able to play if the balance of men and women isn't right for your lines. "We have enough people" and "we can field the match" are two different questions.
 
@@ -78,7 +78,7 @@ Here's what that looks like from a player's side:
 >
 > **Player → Headcount Buddy:** 1 yes 2 no
 >
-> **Headcount Buddy → Player:** Got it — you're in for June 10 and out for June 21. What about July 3?
+> **Headcount Buddy → Player:** Got it — you're in for June 10 and out for June 21.
 
 Players who have already given a firm answer on every match don't get contacted at all. A maybe counts as still unsettled, so it's included and asked again. Players can change their answer at any time, just by texting in.
 
