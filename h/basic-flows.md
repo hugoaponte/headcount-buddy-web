@@ -55,7 +55,7 @@ Other standard opt-out words work too: STOPALL, QUIT, UNSUBSCRIBE, CANCEL, END, 
 
 A few things to know:
 
-- **It works immediately.** Once you've texted STOP, no further messages will be sent to you.
+- **It works immediately.** Once you've texted STOP, Headcount Buddy stops sending you texts about your group.
 - **It's enforced beyond our system.** Opt-outs are honored by your mobile carrier and our messaging provider as well as by us, so it's not just a setting on our side.
 - **The confirmation you see may vary.** Your carrier or our messaging provider may send its own confirmation, either alongside ours or instead of it. Either way, you're opted out.
 - **You can always come back.** Text START whenever you're ready and you'll be opted in again.
@@ -84,7 +84,7 @@ Occasionally the assistant may be briefly unavailable. If that happens, you'll s
 
 > **Headcount Buddy:** I'm feeling a bit under the weather right now. I'll reply to your message as soon as I can. You can also email help@headcountbuddy.com. Thanks for hanging in!
 
-Headcount Buddy will get back to you as soon as it can. If it's urgent, drop a note to **help@headcountbuddy.com**.
+While the assistant is unavailable, the text you sent doesn't reach us. It isn't saved, so nothing will answer it later. Please text again in a little while, and once we're back, your new text will be answered as usual. If it's urgent, drop a note to **help@headcountbuddy.com**.
 
 ---
 
@@ -94,13 +94,13 @@ If the assistant hits a hiccup while handling your message, you may see:
 
 > **Headcount Buddy:** Sorry — something went wrong on my end and I couldn't process that. Want me to try again?
 
-Just reply and your next message will kick off a fresh attempt.
+Just reply and your next message will start a fresh attempt. If it keeps happening, email **help@headcountbuddy.com**.
 
 ---
 
 ## Getting started as an organizer
 
-Ready to set up a team? Email **help@headcountbuddy.com** and we'll get you going. Once your team is created, you share the number (+1-425-552-8339) with your players and ask each of them to text START. That's all it takes.
+Ready to set up a team? Email **help@headcountbuddy.com** and we'll get you going. Once your team is created and your players are added, you share the number (+1-425-552-8339) with them and ask each to text START.
 
 ---
 
