@@ -39,7 +39,7 @@ Or if you organize a team yourself:
 
 **Important:** Headcount Buddy won't text you until you've sent START. Organizers share the number with their players, and each player opts in on their own.
 
-If you've previously opted out and want back in, just text START again. UNSTOP works the same way as START.
+If you've previously opted out and want back in, just text START again. UNSTOP works the same way as START. (When you come back after opting out, the confirmation you see may come from our messaging provider rather than from us.)
 
 ---
 
@@ -56,7 +56,7 @@ Other standard opt-out words work too: STOPALL, QUIT, UNSUBSCRIBE, CANCEL, END, 
 A few things to know:
 
 - **It works immediately.** Once you've texted STOP, Headcount Buddy stops sending you texts about your group.
-- **It's enforced beyond our system.** Opt-outs are honored by your mobile carrier and our messaging provider as well as by us, so it's not just a setting on our side.
+- **It's enforced beyond our system.** Our messaging provider honors your opt-out as well as us, and with STOP your mobile carrier blocks messages too, so it's not just a setting on our side.
 - **The confirmation you see may vary.** Your carrier or our messaging provider may send its own confirmation, either alongside ours or instead of it. Either way, you're opted out.
 - **You can always come back.** Text START whenever you're ready and you'll be opted in again.
 
@@ -94,7 +94,7 @@ If the assistant hits a hiccup while handling your message, you may see:
 
 > **Headcount Buddy:** Sorry — something went wrong on my end and I couldn't process that. Want me to try again?
 
-Just reply and your next message will start a fresh attempt. If it keeps happening, email **help@headcountbuddy.com**.
+Just reply and your next message will start a fresh turn. A temporary hiccup often clears up on the retry. If it keeps happening, email **help@headcountbuddy.com**.
 
 ---
 
