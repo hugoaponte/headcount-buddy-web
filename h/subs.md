@@ -1,193 +1,97 @@
-# Finding Subs When You're Short
+# Finding subs when you're short
 
-When your event is short and you've run out of people to ask on your own roster, Headcount Buddy can search across the other teams and groups you run, and the ones your team's other captains and co-captains run. It finds a substitute mostly by text, without you composing a single outreach message yourself.
+When your event is short, you can text Headcount Buddy and it will go find subs for you. It asks other groups for people, one group at a time, and tells you as soon as someone says yes. You approve the plan before anyone gets a text.
 
-This page explains how that search works: how you kick it off, how the assistant moves through your teams one at a time, what the status updates mean, and how everyone gets a clean close-out when the search is done.
+## What it looks like
 
----
+**You:** Find a sub for Saturday
 
-## How it starts
+**Headcount Buddy:** Happy to. Saturday's short 2 players. Here's who I can ask:
 
-The assistant will offer to look for subs automatically when it notices your roster is exhausted, meaning everyone on your team has already replied and you're still short.
+- Weekend Subs: 4 players match what you need and are up for subbing
+- Maple Doubles: 2 players match what you need and are up for subbing
 
-**Example:**
+I'd start with Weekend Subs since it has the most people. Want me to go ahead, or ask in a different order?
 
-> **Headcount Buddy → you:** We're 2 short for Saturday and everyone on the roster has responded. Want me to look for subs?
->
-> **You:** Yes please.
+**You:** Weekend Subs first, then Maple Doubles
 
-You can also kick it off yourself at any time:
+**Headcount Buddy:** On it. Asking Weekend Subs now.
 
-> **You:** Find me a sub for Saturday's practice.
+Nothing goes out until you've seen the teams and said go. If only one group can be asked, there's nothing to rank, so it just checks that you want to proceed. If you'd rather skip subs, say so and nothing is sent.
 
-Either way, the assistant won't contact anyone until you've approved a plan.
+The numbers mean *players who fit what the event needs and are up for subbing*. They aren't a count of everyone in the group. If you're short a woman, for example, only women are counted.
 
----
+If some people on your own team haven't answered yet, the assistant mentions that first. It offers to ask them alongside the sub options. It's your call, and if you'd rather go straight to subs, it does.
 
-## Seeing the plan before anyone is contacted
+## Where it looks
 
-When you ask for subs, the assistant checks those other teams. That includes any group kept just for subs (like "My Subs"). It shows you who can be asked on each team before doing anything.
+The search looks at the other teams and groups you run. It also looks at the ones your team's other captains and co-captains run. A group you keep just for subs counts too.
 
-**Example:**
+It can only reach people already in Headcount Buddy. If there's no other group to ask, the assistant will say so and suggest starting a group for your subs. To set one up, or if you get stuck, email help@headcountbuddy.com.
 
-> **Headcount Buddy → you:** Here's who I can reach:
->
-> • My Subs: 2 players match what you need and are up for subbing
-> • Old Slicers: 5 players match what you need and are up for subbing
->
-> Want me to go ahead with both, or just one? And in which order?
+Matches work differently. Match players have to be formally on the team, so the assistant won't search other groups for one. Fill a match from your own roster instead.
 
-Those numbers count only people who fit what the event still needs and have opted in to sub opportunities. They aren't the size of the whole team, so they'll usually be much smaller than the roster you know.
+## How a search works: two different waits
 
-If some people on your own team haven't answered yet, the assistant mentions that first and offers to ask them too, right alongside the sub options. It's only an offer. If you'd rather go straight to subs, just say so.
+Each person it reaches goes through up to two steps. Your status report shows which step they're on.
 
-**Nothing goes out until you say go.** The assistant always shows you this plan and waits for your approval. It also picks up on whether you're short on men, women, or both, and recommends the team or teams whose mix best fits what you need, so you can make an informed choice before committing to an order.
+**Step 1: Opt in.** Before someone can be asked to sub for another group, they have to say they're open to sub requests at all. If they haven't answered that question before, they get a short text first. It asks whether they want to hear about sub openings, never want them, or want to be asked again next time.
 
----
+**Step 2: The actual ask.** Once someone is opted in, whether they just said yes or already had, they get the real ask with the day, time and place. They reply yes or no.
 
-## Choosing your team order
+That gives you two separate statuses:
 
-When more than one team is available, the assistant asks you which to try and in what order, based on each team's makeup and the current event's needs. There's no saved ranking; it asks fresh each time. If only one team is available, there's nothing to rank, so it just asks whether to proceed.
+- **Waiting on opt-in:** the ask hasn't reached them yet. They haven't answered the "want sub requests?" question.
+- **Waiting on their reply:** they've seen the ask and haven't said yes or no.
 
-> **Headcount Buddy → you:** Which team should I try first, My Subs or Old Slicers?
->
-> **You:** My Subs first, then Old Slicers.
->
-> **Headcount Buddy → you:** Got it. Starting with My Subs now.
+Anyone who answers "ask me later" stays unset and gets asked again on a future search. Anyone who opts out is skipped and never asked again. Some people can't be texted, and they're asked on their schedule page instead. They count as asked and waited on just like everyone else.
 
----
+## One team at a time
 
-## How the search moves through your teams
+The search works through your approved teams in the order you picked, one at a time. It asks people on the first team and gives them a window to respond. It moves on to the next team when everyone it asked has answered or the window runs out. The window gets shorter as the event gets closer:
 
-Once you approve, the assistant works **one team at a time**, in the order you set. It contacts a batch of people from the first team and gives them a window to respond. That window gets shorter the closer the event is.
+- More than a day away: about an hour
+- Under a day away: about 20 minutes
+- Under 4 hours away: about 5 minutes
 
-When the current batch is done (everyone has replied, timed out, or been skipped), it either moves to the next batch on the same team or advances to the next team automatically, with no action needed from you.
+It stops as soon as the spot is filled. Anyone who already said no to this event isn't asked again. Someone who's been asked for subs very recently, for any event, may be skipped so nobody gets bombarded.
 
-This continues until either:
-- The headcount is filled, or
-- Every approved team has been tried
+## Checking in
 
-You can ask "which team are you on now, and when does it move on?" at any time (see below).
+Ask any time how it's going:
 
----
+**You:** How's the sub search going?
 
-## The two-step process for new contacts
+**Headcount Buddy:** Here's where it stands for Saturday, 1 spot still open:
 
-Not everyone on your other teams has told the assistant whether they're open to sub opportunities. For anyone who hasn't answered that question yet, the search works in two steps:
+**Weekend Subs** (asking now)
+- Waiting on opt-in: Dana, Priya
+- Waiting on their reply: Marcus, Lee
+- Said no: Tom
 
-**Step 1: A quick preference question (sent first):**
+**Maple Doubles** (up next)
 
-> **Headcount Buddy → Maria:** Hey Maria, a captain on a connected team (Hugo, Saturday Tennis Scrimmage) may want to reach out about filling in for events. Would you like to be available for these opportunities going forward, opt out entirely, or skip this one and decide later?
+If nobody on Weekend Subs says yes in time, it moves to Maple Doubles.
 
-The actual event details are not included yet. Maria's choices:
+**You:** Which team now, and when does it move on?
 
-- **Opt in:** she's marked as available for sub opportunities, and the actual event ask is sent to her right away in a follow-up message.
-- **Opt out:** she won't be asked about cross-team subs going forward, and the search moves on.
-- **Skip / decide later:** this opportunity passes her by, but she'll be asked the preference question again next time something comes up.
+**Headcount Buddy:** Weekend Subs. I'll move to Maple Doubles when everyone I asked has answered, or in about 20 minutes, whichever comes first.
 
-**Step 2: The actual opportunity (sent only after opting in):**
-
-> **Headcount Buddy → Maria:** Hey, there's an opening for Saturday's practice on May 23 at 2:00 PM at Riverside Tennis Club (Saturday Tennis Scrimmage, Hugo's group). Want to join? Reply with a yes or no and I'll let the captain know.
-
-For anyone who has already opted in, step 1 is skipped and they go straight to the event ask.
-
-### People who don't get texts
-
-Some people haven't agreed to receive texts. They aren't texted, but they aren't left out either. The preference question shows up on their schedule page, and if they've opted in to sub offers, the event ask appears there too. The search waits on them just as it would on a text: they count as waiting on their reply until they answer or the window runs out. Within each team, people the assistant can text are asked first, and people it can reach only on their schedule page are asked in the batches after them.
-
----
-
-## What you see when you check in
-
-You can ask for a status update at any time:
-
-> **You:** Where are we with finding a sub for Saturday?
-
-The assistant gives you a per-team breakdown, by name:
-
-> **Headcount Buddy → you:** Here's where things stand for Saturday's practice:
->
-> **My Subs** (current team):
-> • Waiting on opt-in: Tom
-> • Waiting on their reply: Jose
-> • Accepted: Alice ✓
-> • Declined: Liz
-> • Timed out (no reply): Sam
->
-> **Old Slicers** (up next, once I've worked through My Subs)
->
-> Still need 1 more. I'll reach out to Old Slicers automatically when My Subs is done.
-
-### What "waiting" actually means: two different states
-
-The status report distinguishes between two kinds of waiting, because they mean different things:
-
-**Waiting on opt-in:** this person hasn't told the assistant yet whether they want to receive sub opportunities. The preference question went out, but they haven't replied. The actual event ask has *not* been sent to them yet.
-
-**Waiting on their reply:** this person has already opted in. They received the full event details and the assistant is waiting to hear yes or no.
-
-These are two separate waits, not one vague "pending." If you're wondering why someone hasn't gotten the event details yet, the answer is usually that they're still in the opt-in step.
-
----
+You'll see which teams were asked, who is in each state by name, and what's queued next.
 
 ## When someone says yes
 
-You get a text right away:
+You get a quick text:
 
-> **Headcount Buddy → you:** Alice (from My Subs) is in for Saturday. 3 of 4 confirmed.
+> Marcus (from Weekend Subs) is in for Saturday. 3 of 4 confirmed.
 
-When the headcount is fully filled:
+When the spot is filled, the search ends and any asks still out are cancelled. If someone replies yes after the spot is gone, they get a warm note that it filled just before they answered, and they stay on the list for next time.
 
-> **Headcount Buddy → you:** Bob is in for Saturday. All set, 4 of 4 confirmed.
+## If it runs dry
 
-Once the headcount is filled, the search stops automatically, and no one else is contacted.
+If it works through every team you approved and the spot is still open, you get a summary of how many people were asked and how many said no or never answered. People who opted out of sub requests are only counted, never named. If you have other groups it hasn't tried, it offers to extend the search to them.
 
----
+## If plans change
 
-## When the search runs out of people
-
-If every approved team has been tried and you're still short, the assistant lets you know what it tried:
-
-> **Headcount Buddy → you:** I reached out across My Subs and Old Slicers and couldn't fill the spot. Started at 2 confirmed, now at 3 of 4.
->
-> There's one more team I haven't tried yet, The Hawks, with 6 people who fit what you need. Want me to extend the search there?
-
-Anyone who had opted out of sub opportunities is mentioned only as a count, never by name. If there are no more teams to try, the assistant tells you that too, without asking a follow-up question. The next step is yours.
-
----
-
-## If the event gets cancelled mid-search
-
-If you cancel the event while the search is running, the search stops. People who had already committed get the standard cancellation notice. People who were still being asked, but hadn't said yes yet, get a separate note letting them know the opening is no longer available.
-
----
-
-## If the event moves to a different day
-
-If you move the event to a different day while a sub search is running, the search is stopped automatically. The assistant will let you know, and you can start a fresh search for the new date.
-
----
-
-## Cancelling the search yourself
-
-If you decide you don't want to ask other teams:
-
-> **You:** Never mind, don't reach out to other teams.
-
-The assistant stops the search so no one else is contacted.
-
----
-
-## Players on your approved teams can also volunteer
-
-If a player is on one of the teams you've approved for the search, they can claim the spot on their own before the search reaches them, with no waiting to be asked. They just text the assistant about the game, and if there's still an opening and they fit what the event needs, the assistant puts them in as a sub.
-
----
-
-## Setting up your sub teams
-
-If there are no other teams or groups to draw from yet, the assistant will tell you there's no one to ask and suggest creating a group, even an informal one, just for people you'd call on as subs.
-
-Note that sub-finding works for regular practices and events, but not for matches. Players in a match need to be formally rostered on the team. If you're short for a match, the assistant will let you know and suggest working from your existing roster instead.
-
-To get started or if you have questions, reach out at **help@headcountbuddy.com**.
+- If you cancel the event, anyone who was asked but hadn't answered gets a note that the opening is off.
+- If you stop the search while it's running, it stays stopped until you tell it to resume or add another group.
