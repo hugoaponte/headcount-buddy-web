@@ -4,7 +4,7 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-12-29 · **Version:** 0.14 (this policy and the [terms of service](terms) are versioned together)
+**Last updated:** 2026-12-29 · **Version:** 0.15 (this policy and the [terms of service](terms) are versioned together)
 
 **Status:** Headcount Buddy is in early development. Features, data practices, and this policy may change as the service evolves. Material changes will be announced via the service info page and, where appropriate, via SMS.
 
@@ -111,6 +111,8 @@ We may update this policy as the service evolves. Material changes will be annou
 **[help@headcountbuddy.com](mailto:help@headcountbuddy.com)**
 
 ## Version history
+
+**What changed in 0.15:** nothing in this policy. The terms now name the two numbers our texts come from.
 
 **What changed in 0.14:** you can opt in to our texts by texting `START` or by turning on texts on our website, where we offer it, and we keep how you opted in and the wording you agreed to. We now say that we text you a sign-in code when you ask for one, and name Telnyx, which sends those codes and some of our text messages, among the providers we share data with. The terms now have a "Text messages" section. The list of changes is now here, at the end of the page. Nothing else changes.
 

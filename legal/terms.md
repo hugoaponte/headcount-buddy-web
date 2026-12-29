@@ -4,7 +4,7 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-29 · **Version:** 0.14 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-29 · **Version:** 0.15 (these terms and the [privacy policy](privacy) are versioned together)
 
 **Status:** Headcount Buddy is in early development. Service availability is not guaranteed and the product may contain bugs. These terms may change as the service evolves.
 
@@ -49,7 +49,7 @@ Organizers are responsible for telling players they're being added to the servic
 
 ## Text messages
 
-If you opt in, Headcount Buddy texts you game invites, RSVP requests, updates, match reports and account notices. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for help. You can also write to help@headcountbuddy.com. Carriers are not liable for delayed or undelivered messages.
+If you opt in, Headcount Buddy texts you game invites, RSVP requests, updates, match reports and account notices. Our texts come from 425-552-8339 (425-55-BUDDY) or 972-552-8339 (972-55-BUDDY). Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for help. You can also write to help@headcountbuddy.com. Carriers are not liable for delayed or undelivered messages.
 
 Headcount Buddy's own charges are described under "Fees and plans" below.
 
@@ -95,6 +95,8 @@ We may update these terms as the service evolves. Continued use after material c
 **[help@headcountbuddy.com](mailto:help@headcountbuddy.com)**
 
 ## Version history
+
+**What changed in 0.15:** "Text messages" names the two numbers our texts come from. Nothing else changes.
 
 **What changed in 0.14:** you can opt in to our texts by texting `START` or by turning on texts on our website, where we offer it ("Who can use the service", "What the service does", "Organizers' responsibility for player consent"). "SMS costs" is now "Text messages" and says what we text you and how to stop. The privacy policy now names Telnyx among our providers. The list of changes is now here, at the end of the page. Nothing else changes.
 
