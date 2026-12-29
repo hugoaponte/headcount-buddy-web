@@ -4,31 +4,7 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-12-10 · **Version:** 0.13 (this policy and the [terms of service](terms) are versioned together)
-
-**What changed in 0.13:** we now also advertise on Meta (Facebook and Instagram) and use its tool on our pages, as we do Google's, and we keep the name of the campaign that brought you in a cookie of our own, to see which ads and links work. They never get your name, your phone number or your messages.
-
-**What changed in 0.12:** nothing in this policy. The terms now say finding a substitute for an open group's event is free.
-
-**What changed in 0.11:** Player Recruiting is now called Player Search. Nothing else changes.
-
-**What changed in 0.10:** nothing in this policy. The terms now say plainly that Headcount Buddy has nothing to do with gambling.
-
-**What changed in 0.9:** our public tennis pages are now open to search engines such as Google, so the names, results and estimates on them can appear in search results. Player Recruiting and the recruit cards stay out of search engines. When we correct or remove something on our pages, a search engine may show its earlier copy until it next reads the page. We also advertise Headcount Buddy, on Google and other advertising services, and use their tools on our web pages to see which of our ads work; this policy now says what those services see. They never get your name, your phone number or your messages.
-
-**What changed in 0.8:** this policy now describes Player Recruiting and the recruit cards on our public tennis pages, claiming your player profile, "Open to a new team", telling us you are interested in a player, and the bug reports you can send us from our pages. Player Recruiting, for finding players to play with or a team to play on, searches the public league records we hold, including the town a roster lists beside a player; we do not leave a player out of it on request, a cookie keeps which player you are when you sign in to use it, and a message it helps you write is neither sent nor kept by us. It calls the numbers we compute for a match "win chances" where it used to say "odds". The terms now say we serve the Pacific Northwest. Nothing else changes.
-
-**What changed in 0.7.1:** nothing in this policy. The terms now say that prices include sales tax.
-
-**What changed in 0.7:** the PixieNet partnership ended on November 30, 2026; we delete what PixieNet sent us on December 1, 2026. This policy no longer describes the partnership: its section is replaced by "Data from our former partner, PixieNet", which records what we delete and what we keep. It also says that we hold your email address only if you give it to us, for calendar invites. Nothing else changes.
-
-**What changed in 0.6:** this policy now describes our public tennis pages: what they show and where it comes from. It also describes what we record about visits to our pages and reports, including the cookies we set. It changes how we handle requests about playing history: match results and playing history are facts we cannot promise to remove, and you can ask us to review our interpretation and analysis of them. This replaces the earlier option to ask us to stop using your playing history. It also describes where league records come from more simply: public sources. Nothing else changes.
-
-**What changed in 0.5:** the PixieNet partnership is ending on November 30, 2026. The section "Teams linked to a partner platform (PixieNet)" says so at the top and stays for the record; from that date no data moves between us and PixieNet about any team, and the deletion described at the end of that section runs from it. Nothing else changes.
-
-**What changed in 0.4:** Headcount Buddy now has charges (see the terms, "Fees and plans"), so we keep billing records — described under "What we collect" and "Retention". We still hold no card or bank details.
-
-**What changed in 0.3:** we now describe how we use publicly available tennis results and ratings for scrimmages, lineups and reports, who else sees those reports, and that a second AI provider (DeepSeek) processes messages.
+**Last updated:** 2026-12-29 · **Version:** 0.14 (this policy and the [terms of service](terms) are versioned together)
 
 **Status:** Headcount Buddy is in early development. Features, data practices, and this policy may change as the service evolves. Material changes will be announced via the service info page and, where appropriate, via SMS.
 
@@ -41,7 +17,7 @@ When you (as a player or organizer) interact with Headcount Buddy, we collect:
 - **Phone number** — the number you text us from, or the number an organizer enrolled for you.
 - **Display name** — provided by your organizer when they add you, or the name you give us.
 - **Message content** — the text of SMS messages you send to or receive from us.
-- **Consent state** — when you opted in (`START`) and, if applicable, when you opted out (`STOP`).
+- **Consent state** — when and how you opted in (by texting `START` or on our website), the wording you agreed to and, if applicable, when you opted out (`STOP`).
 - **RSVP and attendance data** — your responses to event invitations (yes, no, etc.) and any free-text notes you include.
 - **Team membership** — which team(s) you belong to, and your role (organizer, player).
 - **Email address** — only if you give it to us, so we can send you calendar invites for your events.
@@ -66,7 +42,7 @@ We do not collect your device's location, card or bank details, or any data beyo
 
 We use this data to:
 
-- Send you SMS messages about your team's events (only after you opt in by texting `START`).
+- Send you SMS messages about your team's events (only after you opt in, by texting `START` or by turning on texts on our website, where we offer it), and a sign-in code when you ask for one.
 - Track RSVPs and headcount for your organizer.
 - Improve the quality of our automated responses through aggregated, de-identified analysis.
 - Balance scrimmages, suggest lineups and court order, and write match and scrimmage reports, using your RSVPs and the public playing history above. Where a player has no rating on record, we estimate one and label it as an estimate.
@@ -82,6 +58,7 @@ We do not sell your data, and we do not use what you tell us in messages, RSVPs 
 To operate the service, we share data with:
 
 - **Twilio, Inc.** — our SMS delivery provider. Twilio sees the content and metadata of messages we send and receive on your behalf. See Twilio's privacy policy at twilio.com/legal/privacy.
+- **Telnyx LLC**, which sends our sign-in codes and some of our text messages. Telnyx sees the content and metadata of the messages it carries. See Telnyx's privacy policy at telnyx.com/privacy-policy.
 - **Anthropic, PBC** — provides AI that generates message responses. Message content (yours and ours) is sent to Anthropic for processing. Anthropic does not train its models on this data per their commercial terms. See Anthropic's privacy policy at anthropic.com/legal/privacy.
 - **DeepSeek** — also provides AI that writes message responses and reports. Message content and the information needed for a reply are sent to it for processing. See DeepSeek's privacy policy at deepseek.com/privacy.
 - **Players and captains on a team** — match and scrimmage reports name the players on each court, including opponents. Each report goes to the people on that team it is meant for.
@@ -132,3 +109,31 @@ We may update this policy as the service evolves. Material changes will be annou
 ## Contact
 
 **[help@headcountbuddy.com](mailto:help@headcountbuddy.com)**
+
+## Version history
+
+**What changed in 0.14:** you can opt in to our texts by texting `START` or by turning on texts on our website, where we offer it, and we keep how you opted in and the wording you agreed to. We now say that we text you a sign-in code when you ask for one, and name Telnyx, which sends those codes and some of our text messages, among the providers we share data with. The terms now have a "Text messages" section. The list of changes is now here, at the end of the page. Nothing else changes.
+
+**What changed in 0.13:** we now also advertise on Meta (Facebook and Instagram) and use its tool on our pages, as we do Google's, and we keep the name of the campaign that brought you in a cookie of our own, to see which ads and links work. They never get your name, your phone number or your messages.
+
+**What changed in 0.12:** nothing in this policy. The terms now say finding a substitute for an open group's event is free.
+
+**What changed in 0.11:** Player Recruiting is now called Player Search. Nothing else changes.
+
+**What changed in 0.10:** nothing in this policy. The terms now say plainly that Headcount Buddy has nothing to do with gambling.
+
+**What changed in 0.9:** our public tennis pages are now open to search engines such as Google, so the names, results and estimates on them can appear in search results. Player Recruiting and the recruit cards stay out of search engines. When we correct or remove something on our pages, a search engine may show its earlier copy until it next reads the page. We also advertise Headcount Buddy, on Google and other advertising services, and use their tools on our web pages to see which of our ads work; this policy now says what those services see. They never get your name, your phone number or your messages.
+
+**What changed in 0.8:** this policy now describes Player Recruiting and the recruit cards on our public tennis pages, claiming your player profile, "Open to a new team", telling us you are interested in a player, and the bug reports you can send us from our pages. Player Recruiting, for finding players to play with or a team to play on, searches the public league records we hold, including the town a roster lists beside a player; we do not leave a player out of it on request, a cookie keeps which player you are when you sign in to use it, and a message it helps you write is neither sent nor kept by us. It calls the numbers we compute for a match "win chances" where it used to say "odds". The terms now say we serve the Pacific Northwest. Nothing else changes.
+
+**What changed in 0.7.1:** nothing in this policy. The terms now say that prices include sales tax.
+
+**What changed in 0.7:** the PixieNet partnership ended on November 30, 2026; we delete what PixieNet sent us on December 1, 2026. This policy no longer describes the partnership: its section is replaced by "Data from our former partner, PixieNet", which records what we delete and what we keep. It also says that we hold your email address only if you give it to us, for calendar invites. Nothing else changes.
+
+**What changed in 0.6:** this policy now describes our public tennis pages: what they show and where it comes from. It also describes what we record about visits to our pages and reports, including the cookies we set. It changes how we handle requests about playing history: match results and playing history are facts we cannot promise to remove, and you can ask us to review our interpretation and analysis of them. This replaces the earlier option to ask us to stop using your playing history. It also describes where league records come from more simply: public sources. Nothing else changes.
+
+**What changed in 0.5:** the PixieNet partnership is ending on November 30, 2026. The section "Teams linked to a partner platform (PixieNet)" says so at the top and stays for the record; from that date no data moves between us and PixieNet about any team, and the deletion described at the end of that section runs from it. Nothing else changes.
+
+**What changed in 0.4:** Headcount Buddy now has charges (see the terms, "Fees and plans"), so we keep billing records — described under "What we collect" and "Retention". We still hold no card or bank details.
+
+**What changed in 0.3:** we now describe how we use publicly available tennis results and ratings for scrimmages, lineups and reports, who else sees those reports, and that a second AI provider (DeepSeek) processes messages.

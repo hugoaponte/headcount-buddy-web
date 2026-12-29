@@ -4,29 +4,7 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-10 · **Version:** 0.13 (these terms and the [privacy policy](privacy) are versioned together)
-
-**What changed in 0.13:** nothing in these terms. The privacy policy now says we also advertise on Meta (Facebook and Instagram) and keep the name of the campaign that brought you.
-
-**What changed in 0.12:** finding a substitute for an open group's event is free; the substitute-finding fee applies to USTA teams only. Nothing else changes.
-
-**What changed in 0.11:** Player Recruiting is now called Player Search. Nothing else changes.
-
-**What changed in 0.10:** we now say plainly that Headcount Buddy has nothing to do with gambling, and that you may not use what we publish for betting. Nothing else changes.
-
-**What changed in 0.9:** Player Recruiting and the What-if may have an allowance per device, which signing in may raise and a Captain subscription removes ("Player Recruiting"). The privacy policy now says our public tennis pages are open to search engines, and how we measure our ads. Nothing else changes.
-
-**What changed in 0.8:** we now serve the Pacific Northwest, not only the Seattle/Eastside area ("Who can use the service"). These terms cover Player Recruiting, for finding players to play with or a team to play on, claiming a player profile and the bug-report form on our tennis pages, say what Player Recruiting may not be used for and that we may limit how many searches a device can run, and say how to credit us when you quote our numbers. The "Plans" line names Captain for unlimited teams. They call the numbers we compute for a match "win chances" where they used to say "odds". Features marked Beta are offered without charge during Beta and may later be limited or included in a paid plan, with notice ("Fees and plans"). Nothing else changes.
-
-**What changed in 0.7.1:** prices include sales tax. The "Taxes" line said tax was added on top; nothing is. Nothing else changes.
-
-**What changed in 0.7:** the PixieNet partnership ended on November 30, 2026, and its section and every other mention of it are gone from these terms. A team that was linked uses Headcount Buddy directly, under these terms like everyone else; subscriptions, charges and refunds for the time a team was on PixieNet remain between its members and PixieNet, under PixieNet's own terms. What happened to the data is in the [privacy policy](privacy). Nothing else changes.
-
-**What changed in 0.6:** these terms now cover the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only and not for betting, and you can tell us about anything on them that concerns you. We also say that report commentary is partly written by AI and is opinion, describe where league records come from more simply (public sources), and say that Headcount Buddy is not affiliated with or endorsed by the USTA. Nothing else changes.
-
-**What changed in 0.5:** the PixieNet partnership is ending on November 30, 2026. The section "Teams linked to a partner platform (PixieNet)" now says so at the top and stays for the record; this is the notice that section promised. Nothing else changes: a team that was linked uses Headcount Buddy directly from December 1, 2026, under the rest of these terms.
-
-**What changed in 0.4:** Headcount Buddy now has charges — a per-event coordination fee from November 16, 2026 and optional paid plans from December 1, 2026 — described under "Fees and plans". The "SMS costs" section changed accordingly; "Termination" notes that stopping does not cancel fees already incurred; "Who can use the service" names the area we serve (Seattle/Eastside, Washington, USA); "Liability" says plainly that our responsibility never exceeds the fees you paid; and the governing law is Washington's, where the service operates (it read California before).
+**Last updated:** 2026-12-29 · **Version:** 0.14 (these terms and the [privacy policy](privacy) are versioned together)
 
 **Status:** Headcount Buddy is in early development. Service availability is not guaranteed and the product may contain bugs. These terms may change as the service evolves.
 
@@ -35,12 +13,12 @@ These terms govern your use of Headcount Buddy ("the service"), an SMS-based ass
 ## Who can use the service
 
 - **Where:** Headcount Buddy is offered to groups and teams in the **Pacific Northwest, USA**. We may decline to serve, or stop serving, a group or team based elsewhere.
-- **Players:** anyone 18 or older with a valid US mobile number whose team organizer has enrolled them and who has texted `START` to opt in.
+- **Players:** anyone 18 or older with a valid US mobile number whose team organizer has enrolled them and, to get texts, who has opted in by texting `START` or by turning on texts on our website, where we offer it.
 - **Organizers:** anyone 18 or older who registers a team. Organizers are responsible for their team's roster, including providing accurate contact information and obtaining informed consent from teammates before enrolling them.
 
 ## What the service does
 
-Headcount Buddy sends and receives SMS messages on behalf of your team. Organizers use it to coordinate practices, matches, scrimmages, RSVPs, headcount, and related operational logistics. Players interact by replying to messages, including SMS-based opt-in (`START`) and opt-out (`STOP`).
+Headcount Buddy sends and receives SMS messages on behalf of your team. Organizers use it to coordinate practices, matches, scrimmages, RSVPs, headcount, and related operational logistics. Players interact by replying to messages. Players opt in by texting `START` or by turning on texts on our website, where we offer it, and opt out by texting `STOP`.
 
 We use AI (large language models) to generate responses and to act on the organizer's behalf in coordinating their group's logistics. The AI is not always right. Organizers should review important communications and decisions, especially around schedule changes, group-wide announcements, or other sensitive matters.
 
@@ -67,11 +45,13 @@ You agree not to:
 
 ## Organizers' responsibility for player consent
 
-Organizers are responsible for telling players they're being added to the service before adding them, and for sharing the Headcount Buddy phone number so the player can opt in via SMS. Headcount Buddy will not send proactive messages to any player who has not directly opted in via `START`. An organizer can never opt a player in on their behalf. If you (as an organizer) add a phone number you do not have permission to contact, that is a violation of these terms and likely a violation of US law (TCPA, A2P 10DLC carrier rules); your account may be suspended.
+Organizers are responsible for telling players they're being added to the service before adding them, and for sharing the Headcount Buddy phone number so the player can opt in. Headcount Buddy will not send proactive messages to any player who has not opted in themselves, by `START` or on our website. An organizer can never opt a player in on their behalf. If you (as an organizer) add a phone number you do not have permission to contact, that is a violation of these terms and likely a violation of US law (TCPA, A2P 10DLC carrier rules); your account may be suspended.
 
-## SMS costs
+## Text messages
 
-Standard message and data rates from your mobile carrier may apply. Headcount Buddy's own charges are described under "Fees and plans" below.
+If you opt in, Headcount Buddy texts you game invites, RSVP requests, updates, match reports and account notices. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for help. You can also write to help@headcountbuddy.com. Carriers are not liable for delayed or undelivered messages.
+
+Headcount Buddy's own charges are described under "Fees and plans" below.
 
 ## Fees and plans
 
@@ -113,3 +93,29 @@ We may update these terms as the service evolves. Continued use after material c
 ## Contact
 
 **[help@headcountbuddy.com](mailto:help@headcountbuddy.com)**
+
+## Version history
+
+**What changed in 0.14:** you can opt in to our texts by texting `START` or by turning on texts on our website, where we offer it ("Who can use the service", "What the service does", "Organizers' responsibility for player consent"). "SMS costs" is now "Text messages" and says what we text you and how to stop. The privacy policy now names Telnyx among our providers. The list of changes is now here, at the end of the page. Nothing else changes.
+
+**What changed in 0.13:** nothing in these terms. The privacy policy now says we also advertise on Meta (Facebook and Instagram) and keep the name of the campaign that brought you.
+
+**What changed in 0.12:** finding a substitute for an open group's event is free; the substitute-finding fee applies to USTA teams only. Nothing else changes.
+
+**What changed in 0.11:** Player Recruiting is now called Player Search. Nothing else changes.
+
+**What changed in 0.10:** we now say plainly that Headcount Buddy has nothing to do with gambling, and that you may not use what we publish for betting. Nothing else changes.
+
+**What changed in 0.9:** Player Recruiting and the What-if may have an allowance per device, which signing in may raise and a Captain subscription removes ("Player Recruiting"). The privacy policy now says our public tennis pages are open to search engines, and how we measure our ads. Nothing else changes.
+
+**What changed in 0.8:** we now serve the Pacific Northwest, not only the Seattle/Eastside area ("Who can use the service"). These terms cover Player Recruiting, for finding players to play with or a team to play on, claiming a player profile and the bug-report form on our tennis pages, say what Player Recruiting may not be used for and that we may limit how many searches a device can run, and say how to credit us when you quote our numbers. The "Plans" line names Captain for unlimited teams. They call the numbers we compute for a match "win chances" where they used to say "odds". Features marked Beta are offered without charge during Beta and may later be limited or included in a paid plan, with notice ("Fees and plans"). Nothing else changes.
+
+**What changed in 0.7.1:** prices include sales tax. The "Taxes" line said tax was added on top; nothing is. Nothing else changes.
+
+**What changed in 0.7:** the PixieNet partnership ended on November 30, 2026, and its section and every other mention of it are gone from these terms. A team that was linked uses Headcount Buddy directly, under these terms like everyone else; subscriptions, charges and refunds for the time a team was on PixieNet remain between its members and PixieNet, under PixieNet's own terms. What happened to the data is in the [privacy policy](privacy). Nothing else changes.
+
+**What changed in 0.6:** these terms now cover the tennis pages we publish for anyone to read: they present public league records and our own estimates, for information only and not for betting, and you can tell us about anything on them that concerns you. We also say that report commentary is partly written by AI and is opinion, describe where league records come from more simply (public sources), and say that Headcount Buddy is not affiliated with or endorsed by the USTA. Nothing else changes.
+
+**What changed in 0.5:** the PixieNet partnership is ending on November 30, 2026. The section "Teams linked to a partner platform (PixieNet)" now says so at the top and stays for the record; this is the notice that section promised. Nothing else changes: a team that was linked uses Headcount Buddy directly from December 1, 2026, under the rest of these terms.
+
+**What changed in 0.4:** Headcount Buddy now has charges — a per-event coordination fee from November 16, 2026 and optional paid plans from December 1, 2026 — described under "Fees and plans". The "SMS costs" section changed accordingly; "Termination" notes that stopping does not cancel fees already incurred; "Who can use the service" names the area we serve (Seattle/Eastside, Washington, USA); "Liability" says plainly that our responsibility never exceeds the fees you paid; and the governing law is Washington's, where the service operates (it read California before).
