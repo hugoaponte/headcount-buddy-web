@@ -41,7 +41,7 @@ No link yet? **[Sign up on Headcount Buddy on the web](https://headcountbuddy.ap
 
 Once you text START, Headcount Buddy texts you about your group's games: when a game needs your answer, a reminder before it, and any change or cancellation. The texts that ask for your answer link to your schedule page.
 
-We never text you unless you text START first, and each person opts in from their own phone. Message frequency varies. Message and data rates may apply. Reply HELP for help, STOP to opt out.
+We never text you unless you opt in first, by texting START or on our website, where we offer it, and each person opts in themselves. Message frequency varies. Message and data rates may apply. Reply HELP for help, STOP to opt out.
 
 ## What it costs
 
