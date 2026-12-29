@@ -31,7 +31,7 @@ Bob's captain Mike has told Bob to text the team's Headcount Buddy number to opt
 >
 > **Bob →** START
 >
-> **Headcount Buddy →** You're in! Headcount Buddy will text you about games, scrimmages and other events. You're a player on Lake Tigers. Msg frequency varies, msg & data rates may apply. Reply HELP for help, STOP to opt out.
+> **Headcount Buddy →** You're in! Headcount Buddy will text you game invites, RSVP requests, updates, match reports and account notices for Lake Tigers. What Headcount Buddy does: https://hcb.onl/welcome Msg frequency varies. Msg & data rates may apply. Reply HELP for help, STOP to opt out.
 
 After Bob replies `START`, we record his consent. No message is sent to him until that point. A player can also opt in by turning on texts on our website, where we offer it.
 
@@ -85,7 +85,7 @@ While Headcount Buddy is in early development, organizers interested in running 
 
 > **Jane →** START
 >
-> **Headcount Buddy →** You're in! Headcount Buddy will text you about games, scrimmages and other events once your organizer adds you to a group. Msg frequency varies, msg & data rates may apply. Reply HELP for help, STOP to opt out.
+> **Headcount Buddy →** You're in! Headcount Buddy will text you game invites, RSVP requests, updates, match reports and account notices once your organizer adds you to a group. What Headcount Buddy does: https://hcb.onl/welcome Msg frequency varies. Msg & data rates may apply. Reply HELP for help, STOP to opt out.
 >
 > **Jane →** ALPHA
 >
