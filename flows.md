@@ -4,7 +4,7 @@ title: Headcount Buddy — example message flows
 
 # Example message flows
 
-These are sample conversations between Headcount Buddy and a player or an organizer (a team captain, coach, club manager, or scrimmage organizer — whoever runs the group). Anything you receive from us will look like one of these patterns. We never send proactive messages to a player who has not first texted `START`.
+These are sample conversations between Headcount Buddy and a player or an organizer (a team captain, coach, club manager, or scrimmage organizer — whoever runs the group). Anything you receive from us will look like one of these patterns. We never send proactive messages to a player who has not first opted in, by texting `START` or on our website, where we offer it.
 
 This page is split in two sections, both listed below: **basic flows** cover opt-in, opt-out, and account management — these are implemented today and govern every interaction with Headcount Buddy. **Functional flows** show what the service will do once a player is enrolled — these describe the design and are not yet implemented.
 
@@ -33,7 +33,7 @@ Bob's captain Mike has told Bob to text the team's Headcount Buddy number to opt
 >
 > **Headcount Buddy →** You're in! Headcount Buddy will text you about games, scrimmages and other events. You're a player on Lake Tigers. Msg frequency varies, msg & data rates may apply. Reply HELP for help, STOP to opt out.
 
-After Bob replies `START`, we record his consent. No message is sent to him until that point.
+After Bob replies `START`, we record his consent. No message is sent to him until that point. A player can also opt in by turning on texts on our website, where we offer it.
 
 The opt-in confirmation names the team(s) the organizer has already enrolled Bob on. A player who texts `START` *before* any organizer has rostered them sees a generic version that ends `…once your organizer adds you to a group.` instead. Captains see `You're an organizer of {team}.`, and a captain who's also rostered on someone else's team sees a second sentence: `You also play on {team}.`. Users on multiple teams see the most-active one named plus `and N other(s)`, e.g. `You're a player on Lake Tigers and 2 others.` — the same shape on both the organizer and player sides.
 

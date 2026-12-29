@@ -6,15 +6,17 @@ title: Headcount Buddy — service info
 
 Headcount Buddy is an agent that helps amateur sports groups coordinate RSVPs and headcount for practices, matches, games, and scrimmages. We're initially available through SMS (WhatsApp, iMessage, and email planned for later).
 
-If you're seeing this page, your group's organizer (a team captain, coach, or whoever runs your pickup game) likely shared our number with you. We never message you proactively until you opt in — see "How players join" below for the exact opt-in step.
+If you're seeing this page, your group's organizer (a team captain, coach, or whoever runs your pickup game) likely shared our number with you. We never message you proactively until you opt in — see "How players join" below for how to opt in.
 
 ## How players join
 
 Your team's organizer (captain, coach, or group leader) will share the Headcount Buddy number with you and ask you to text in. To join:
 
-**Text START to +1 (425) 552-8339** to get Headcount Buddy text messages about your team's practices, matches, scrimmages, RSVPs, and schedule changes.
+**Text START to +1 (425) 552-8339** to get Headcount Buddy text messages: game invites, RSVP requests, updates, match reports and account notices.
 
-Each player opts in themselves, from their own phone — your organizer cannot opt you in for you. You'll get a confirmation text once you've joined.
+You can also turn on texts on our website, where we offer it.
+
+Each player opts in themselves — your organizer cannot opt you in for you. You'll get a confirmation text once you've joined.
 
 Message frequency varies. Message and data rates may apply. Reply HELP for help, STOP to opt out. For help, email [help@headcountbuddy.com](mailto:help@headcountbuddy.com).
 
@@ -24,12 +26,14 @@ For more information, read our [Terms of Service](/legal/terms) and [Privacy Pol
 
 ## What kind of messages you'll receive
 
-Once you opt in by texting **START**, you may receive messages about:
+Once you opt in, you may receive messages about:
 
 - Upcoming practices, matches, games, or scrimmages on your group's schedule.
 - Requests to confirm whether you'll attend (RSVP).
 - Headcount updates ("we have enough players — see you Saturday").
 - Schedule changes, cancellations, and other event updates from your organizer or league.
+- Match reports for your team.
+- Account notices, such as a monthly statement.
 - Occasional related coordination messages (logistics, helpful info, etc.) — always tied to events you're attending.
 
 You can also text us anytime — to ask about your team's upcoming events, update your availability, raise your hand for an open spot, or just give feedback. We treat your group's messages like a conversation, not a form.
