@@ -14,7 +14,9 @@ Your team's organizer (captain, coach, or group leader) will share the Headcount
 
 **Text START to +1 (425) 552-8339** to get Headcount Buddy text messages: game invites, RSVP requests, updates, match reports and account notices.
 
-You can also turn on texts on our website, where we offer it.
+You can also turn on texts on our website, at [hcb.onl/texts-on](https://hcb.onl/texts-on).
+
+We will not share mobile information with third parties for promotional or marketing purposes.
 
 Each player opts in themselves — your organizer cannot opt you in for you. You'll get a confirmation text once you've joined.
 
