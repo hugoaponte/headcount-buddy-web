@@ -4,7 +4,7 @@ title: Headcount Buddy — privacy policy
 
 # Privacy policy
 
-**Last updated:** 2026-12-29 · **Version:** 0.15 (this policy and the [terms of service](terms) are versioned together)
+**Last updated:** 2026-12-30 · **Version:** 0.16 (this policy and the [terms of service](terms) are versioned together)
 
 **Status:** Headcount Buddy is in early development. Features, data practices, and this policy may change as the service evolves. Material changes will be announced via the service info page and, where appropriate, via SMS.
 
@@ -111,6 +111,8 @@ We may update this policy as the service evolves. Material changes will be annou
 **[help@headcountbuddy.com](mailto:help@headcountbuddy.com)**
 
 ## Version history
+
+**What changed in 0.16:** nothing in this policy. The terms now say when the two fees do not apply between teams that share a captain.
 
 **What changed in 0.15:** nothing in this policy. The terms now name the two numbers our texts come from.
 

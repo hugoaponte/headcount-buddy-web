@@ -42,6 +42,7 @@ Finding a sub:
 - **For a league team's event:** a fee per sub found, paid by whoever asked.
 - **For an open group's event:** free.
 - **The sub** pays the usual coordination fee.
+- **Between two teams on the Captain plan that share a captain or co-captain:** no fee, for the sub or for whoever asked.
 
 ## Plans
 

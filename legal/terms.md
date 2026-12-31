@@ -4,7 +4,7 @@ title: Headcount Buddy — terms of service
 
 # Terms of service
 
-**Last updated:** 2026-12-29 · **Version:** 0.15 (these terms and the [privacy policy](privacy) are versioned together)
+**Last updated:** 2026-12-30 · **Version:** 0.16 (these terms and the [privacy policy](privacy) are versioned together)
 
 **Status:** Headcount Buddy is in early development. Service availability is not guaranteed and the product may contain bugs. These terms may change as the service evolves.
 
@@ -60,6 +60,7 @@ Using Headcount Buddy on the web is free. Some things cost money. The current pr
 - **Coordination fee.** From **November 16, 2026**, saying yes to an event run by an open group, or taking a spot as a substitute on a team or group you are not a member of, carries a coordination fee (currently $1 per event). The fee applies when the event is held: a cancelled event carries no fee; a yes you do not show up for still does. Organizers pay no fee on the events they run. Members of a USTA league team pay no fee on their own team's events while that policy is in effect, and members of a team on the Captain Intel plan pay none on that team's events.
 - **Plans.** From **December 1, 2026**, texting the assistant in your own words requires the **Agent** plan. **Event Unlimited** removes the coordination fee for its holder. **Captain Intel** is a per-team plan a captain may take for the team's reports and tools; it includes the Agent plan for the team's captains and co-captains. **Captain for unlimited teams** is one person's plan that covers every team they captain or co-captain, new ones included. Without a plan you still receive texts with the links you need, and the web keeps working.
 - **Substitute-finding fee.** When you ask us to find a substitute from outside your group for a USTA team's event, a fee (currently $3 per substitute found) is charged to you, the person who asked. Finding a substitute for an open group's event is free.
+- **Teams that share a captain.** Neither fee applies between two teams that both hold a Captain plan and have a captain or co-captain in common.
 - **Statements and payment.** At the end of each calendar month we issue a statement for that month's fees and, if you have a plan, for the coming month. We text it to you, and it is also available on your schedule page. Payment is due within five days, by Venmo to the account named on the statement, using the reference the statement gives you. Plans do not renew automatically: your next month appears on your statement, and paying it continues the plan. A month of a plan is paid in advance and is not refunded once it has started; you stop a plan by not paying for the next month.
 - **If a statement is not paid.** After the due date, until the fees on the statement are settled, you cannot say yes to new events — by text or on the web — and any plan on the statement lapses. Your existing RSVPs and your history stay. We may decline service to an account whose fees go repeatedly unpaid.
 - **Taxes.** Prices include sales tax; nothing is added to them.
@@ -95,6 +96,8 @@ We may update these terms as the service evolves. Continued use after material c
 **[help@headcountbuddy.com](mailto:help@headcountbuddy.com)**
 
 ## Version history
+
+**What changed in 0.16:** under "Fees and plans", the coordination fee and the substitute-finding fee do not apply between two teams that both hold a Captain plan and have a captain or co-captain in common. Nothing else changes.
 
 **What changed in 0.15:** "Text messages" names the two numbers our texts come from. Nothing else changes.
 
