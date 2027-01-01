@@ -10,9 +10,9 @@ Headcount Buddy currently serves the **Pacific Northwest, USA**.
 
 ## Where you stand
 
-- **An organizer added you to a group, or you joined one through a link:** you are in, and nothing more is needed. You will hear about the group's games as they come up.
+- **An organizer added you to a group, or you joined one through a link:** you are in the group. To get texts about its games, text START to +1 (425) 552-8339 or turn on texts at [hcb.onl/texts-on](https://hcb.onl/texts-on). We don't text you about games until you do.
 - **You claimed a spot in an event:** your yes is saved, and the organizer can see it.
-- **Not in a group yet:** nothing happens until an organizer adds you; then you will hear from Headcount Buddy about that group's games.
+- **Not in a group yet:** once an organizer adds you, you can see that group's games on your schedule page. Texts start only after you turn them on.
 
 ## What Headcount Buddy does
 
