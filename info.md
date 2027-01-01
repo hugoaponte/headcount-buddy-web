@@ -72,7 +72,7 @@ Reply **START**.
 
 ## Cost
 
-Standard message and data rates from your mobile carrier may apply. Headcount Buddy does not charge players anything — your organizer pays the service fee.
+Standard message and data rates from your mobile carrier may apply. Using Headcount Buddy on the web is free. Joining an event outside your league team has a $1 coordination fee, finding a sub for a league team has a fee, and monthly plans are optional. Prices are on the [plans page](plans).
 
 ## Policies
 
